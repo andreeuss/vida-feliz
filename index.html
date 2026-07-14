@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es" data-appearance="luz" data-font="comfortable">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#58745f">
+  <meta name="description" content="Un mensaje de Vida Feliz para leer con calma y llevar a la reflexión cada día.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Vida Feliz">
+  <title>Vida Feliz — Un mensaje para cada día</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./data/mensajes.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Saltar al contenido principal</a>
+
+  <header class="topbar" aria-label="Encabezado principal">
+    <a class="brand" href="#hoy" aria-label="Ir al mensaje de hoy">
+      <img src="./icons/icon-192.png" alt="" width="44" height="44">
+      <span>
+        <strong>Vida Feliz</strong>
+        <small>Un mensaje para cada día</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#hoy" data-route-link="hoy"><span data-icon="sun"></span>Hoy</a>
+      <a href="#temas" data-route-link="temas"><span data-icon="grid"></span>Temas</a>
+      <a href="#favoritos" data-route-link="favoritos"><span data-icon="heart"></span>Favoritos</a>
+      <a href="#mas" data-route-link="mas"><span data-icon="more"></span>Más</a>
+    </nav>
+  </header>
+
+  <div id="update-banner" class="update-banner" hidden>
+    <span>Hay una versión nueva disponible.</span>
+    <button type="button" data-action="apply-update">Actualizar</button>
+  </div>
+
+  <main id="app" tabindex="-1" aria-live="polite"></main>
+
+  <nav class="bottom-nav" aria-label="Navegación principal móvil">
+    <a href="#hoy" data-route-link="hoy"><span data-icon="sun"></span><span>Hoy</span></a>
+    <a href="#temas" data-route-link="temas"><span data-icon="grid"></span><span>Temas</span></a>
+    <a href="#favoritos" data-route-link="favoritos"><span data-icon="heart"></span><span>Favoritos</span></a>
+    <a href="#mas" data-route-link="mas"><span data-icon="more"></span><span>Más</span></a>
+  </nav>
+
+  <button id="serene-exit" class="serene-exit" type="button" data-action="exit-serene" hidden>
+    <span data-icon="close"></span>Salir de lectura serena
+  </button>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+  <noscript>Esta aplicación necesita JavaScript para mostrar y organizar los mensajes.</noscript>
+</body>
+</html>
