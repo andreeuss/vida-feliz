@@ -282,6 +282,9 @@ main { min-height: calc(100vh - 76px); }
 .page-header h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.45rem); letter-spacing: -.025em; }
 .page-header p:last-child { margin: 10px 0 0; color: var(--muted); }
 
+
+.daily-message-reveal { animation: daily-message-fade 320ms ease-out both; }
+@keyframes daily-message-fade { from { opacity: 0; } to { opacity: 1; } }
 .message-reader {
   position: relative;
   overflow: hidden;

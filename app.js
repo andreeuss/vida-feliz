@@ -2,9 +2,10 @@
   "use strict";
 
   const CONFIG = Object.freeze({
-    fechaBase: "2026-01-01",
-    version: "2.0.0",
+    fechaBase: "2026-07-16",
+    version: "3.0.0",
     totalMensajes: 200,
+    semillaBase: "vida-feliz-mensaje-diario",
     pageSize: 18,
     storagePrefix: "vida-feliz:"
   });
@@ -173,21 +174,69 @@
     render({ preserveScroll: true });
   }
 
-  function localDateOnly(date) { return new Date(date.getFullYear(), date.getMonth(), date.getDate()); }
+  function localDayNumber(date) {
+    return Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000);
+  }
 
   function parseBaseDate() {
     const parts = CONFIG.fechaBase.split("-").map(Number);
     return new Date(parts[0], parts[1] - 1, parts[2]);
   }
 
-  function dailyMessageIndex(date) {
-    const today = localDateOnly(date || new Date());
-    const base = localDateOnly(parseBaseDate());
-    const days = Math.floor((today.getTime() - base.getTime()) / 86400000);
-    return ((days % CONFIG.totalMensajes) + CONFIG.totalMensajes) % CONFIG.totalMensajes;
+  function elapsedDays(date) {
+    return localDayNumber(date || new Date()) - localDayNumber(parseBaseDate());
   }
 
-  function dailyMessage(date) { return messages[dailyMessageIndex(date || new Date())]; }
+  function hashSeed(value) {
+    let hash = 2166136261;
+    const text = String(value);
+    for (let index = 0; index < text.length; index += 1) {
+      hash ^= text.charCodeAt(index);
+      hash = Math.imul(hash, 16777619);
+    }
+    return hash >>> 0;
+  }
+
+  function seededRandom(seed) {
+    let stateValue = seed >>> 0;
+    return function () {
+      stateValue += 0x6D2B79F5;
+      let value = stateValue;
+      value = Math.imul(value ^ (value >>> 15), value | 1);
+      value ^= value + Math.imul(value ^ (value >>> 7), value | 61);
+      return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function shuffledMessageIds(cycleNumber) {
+    const ids = Array.from({ length: CONFIG.totalMensajes }, function (_, index) { return index + 1; });
+    const random = seededRandom(hashSeed(CONFIG.semillaBase + ":" + cycleNumber));
+    for (let index = ids.length - 1; index > 0; index -= 1) {
+      const swapIndex = Math.floor(random() * (index + 1));
+      const current = ids[index];
+      ids[index] = ids[swapIndex];
+      ids[swapIndex] = current;
+    }
+    if (cycleNumber > 0) {
+      const previous = shuffledMessageIds(cycleNumber - 1);
+      if (previous[previous.length - 1] === ids[0]) {
+        const swapIndex = ids.length > 1 ? 1 : 0;
+        const current = ids[0];
+        ids[0] = ids[swapIndex];
+        ids[swapIndex] = current;
+      }
+    }
+    return ids;
+  }
+
+  function dailyMessageId(date) {
+    const days = elapsedDays(date || new Date());
+    const cycleNumber = Math.floor(days / CONFIG.totalMensajes);
+    const position = ((days % CONFIG.totalMensajes) + CONFIG.totalMensajes) % CONFIG.totalMensajes;
+    return shuffledMessageIds(cycleNumber)[position];
+  }
+
+  function dailyMessage(date) { return messageById(dailyMessageId(date || new Date())); }
 
   function scheduleMidnightRefresh() {
     clearTimeout(state.midnightTimer);
@@ -199,11 +248,18 @@
     }, Math.max(1000, next.getTime() - now.getTime()));
   }
 
-  function getGreeting() {
-    const hour = new Date().getHours();
-    if (hour < 12) return "Buenos días";
-    if (hour < 19) return "Buenas tardes";
-    return "Buenas noches";
+  function getGreeting(date) {
+    const hour = (date || new Date()).getHours();
+    if (hour >= 5 && hour < 12) return "Bendecido día";
+    if (hour >= 12 && hour < 19) return "Bendecida tarde";
+    return "Bendecida noche";
+  }
+
+  function scheduleGreetingRefresh() {
+    window.setInterval(function () {
+      const eyebrow = document.querySelector(".hero .eyebrow");
+      if (eyebrow && parseRoute().name === "home") eyebrow.textContent = getGreeting();
+    }, 60000);
   }
 
   function formatDate(date) {
@@ -261,7 +317,7 @@
         ${messageActions(message, opts.serene !== false)}
         <aside class="reflection">
           <h3>Reflexión para tu día</h3>
-          <p>${escapeHtml(message.preguntaReflexion || "¿Qué enseñanza de este mensaje puedes llevar hoy a tu vida?")}</p>
+          <p>${escapeHtml(message.reflexion || message.preguntaReflexion || "¿Qué enseñanza de este mensaje puedes llevar hoy a tu vida?")}</p>
         </aside>
         <p class="source-note">
           <strong>Vida Feliz · Mensaje N.º ${message.numeroOriginal}</strong>
@@ -379,7 +435,7 @@
           <p class="intro">Lee con calma. Permite que el mensaje acompañe tus pensamientos y tus acciones durante el día.</p>
           <p class="date">${escapeHtml(formatDate(new Date()))}</p>
         </header>
-        ${messageReader(message, { navigation: false, serene: true })}
+        <div class="daily-message-reveal">${messageReader(message, { navigation: false, serene: true })}</div>
       </section>`;
   }
 
@@ -857,8 +913,13 @@
   function validateContent() {
     if (messages.length !== CONFIG.totalMensajes) return false;
     const numbers = messages.map(function (message) { return Number(message.numeroOriginal); });
-    const unique = new Set(numbers);
-    return unique.size === CONFIG.totalMensajes && numbers.every(function (number, index) { return number === index + 1; }) && messages.every(function (message) { return String(message.textoOriginal || "").trim().length > 0; });
+    const uniqueNumbers = new Set(numbers);
+    const reflections = messages.map(function (message) { return String(message.reflexion || message.preguntaReflexion || "").trim(); });
+    const uniqueReflections = new Set(reflections.map(normalizeText));
+    return uniqueNumbers.size === CONFIG.totalMensajes &&
+      numbers.every(function (number, index) { return number === index + 1; }) &&
+      messages.every(function (message) { return String(message.textoOriginal || "").trim().length > 0; }) &&
+      reflections.every(Boolean) && uniqueReflections.size === CONFIG.totalMensajes;
   }
 
   function init() {
@@ -871,6 +932,7 @@
     applyFont(preferredFont, false);
     loadVoices();
     scheduleMidnightRefresh();
+    scheduleGreetingRefresh();
     registerServiceWorker();
 
     if (!validateContent()) {

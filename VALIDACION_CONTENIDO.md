@@ -1,37 +1,17 @@
-# Validación del contenido
+# Validación de contenido — Versión 3.0.0
 
 ## Resultado estructural
 
-- Total de mensajes: **200**.
+- Mensajes encontrados: **200**.
 - Numeración: **continua del 1 al 200**.
-- Números duplicados: **ninguno**.
-- Mensajes sin texto original: **ninguno**.
-- Mensajes sin texto revisado: **ninguno**.
-- Mensajes sin reflexión: **ninguno**.
-- Mensajes sin tema principal: **ninguno**.
+- Mensajes vacíos: **0**.
+- Números duplicados: **0**.
+- Reflexiones encontradas: **200**.
+- Reflexiones vacías: **0**.
+- Reflexiones exactamente duplicadas: **0**.
 
-## Conservación de la fuente de datos
+## Criterio editorial
 
-El archivo `data/mensajes.js` de la versión 2 conserva exactamente el mismo contenido estructurado de la versión anterior.
+Cada reflexión fue creada como una pregunta breve, fraterna y vinculada al sentido específico del mensaje. Las reflexiones son contenido complementario de la aplicación y permanecen pendientes de validación humana antes de una publicación editorial definitiva.
 
-SHA-256 del archivo:
-
-```text
-25de1750f1f810ce4e82130ad357ce3f26de0c384807b9ec9eff765a26d4c846
-```
-
-Cada registro mantiene internamente:
-
-- `textoOriginal`;
-- `textoRevisado`;
-- `estadoValidacion`;
-- `observacionEditorial`;
-- `preguntaReflexion`;
-- tema principal y temas secundarios;
-- palabras clave;
-- número original;
-- fuente.
-
-## Criterio aplicado
-
-La versión 2 modifica la experiencia de uso, la navegación y la apariencia, pero no altera el archivo con los 200 mensajes.
+La matriz `matriz_reflexiones.csv` permite revisar cada correspondencia de forma individual.

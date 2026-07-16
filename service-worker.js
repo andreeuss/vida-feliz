@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_VERSION = "vida-feliz-v2.0.0";
+const CACHE_VERSION = "vida-feliz-v3.0.0";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -58,7 +58,7 @@ self.addEventListener("fetch", event => {
           caches.open(CACHE_VERSION).then(cache => cache.put(request, copy));
         }
         return response;
-      });
+      }).catch(() => cached);
       return cached || networkFetch;
     })
   );

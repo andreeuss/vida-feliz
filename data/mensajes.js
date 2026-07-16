@@ -20,12 +20,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "salud"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué bendición de estar vivo puedes reconocer con gratitud en este día?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué bendición de estar vivo puedes reconocer con gratitud en este día?"
   },
   {
     "id": 2,
@@ -39,12 +40,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "trabajo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cómo puedes convertir una tarea cotidiana en servicio?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes realizar hoy tu trabajo como una oportunidad de crecimiento y servicio?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes realizar hoy tu trabajo como una oportunidad de crecimiento y servicio?"
   },
   {
     "id": 3,
@@ -67,12 +69,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué enseñanza de este mensaje puedes aplicar de inmediato?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué aprendizaje puedes buscar hoy para ampliar tu discernimiento?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué aprendizaje puedes buscar hoy para ampliar tu discernimiento?"
   },
   {
     "id": 4,
@@ -93,12 +96,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "enseña"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué situación podrías esperar hoy con paciencia y sin irritarte?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué situación podrías esperar hoy con paciencia y sin irritarte?"
   },
   {
     "id": 5,
@@ -118,12 +122,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "enfermedad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué relación puedes ofrecer hoy el mismo respeto y consideración que esperas recibir?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué relación puedes ofrecer hoy el mismo respeto y consideración que esperas recibir?"
   },
   {
     "id": 6,
@@ -142,12 +147,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "emoción"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué decisión puedes tomar hoy procurando el menor daño para ti y para los demás?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué decisión puedes tomar hoy procurando el menor daño para ti y para los demás?"
   },
   {
     "id": 7,
@@ -164,12 +170,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "felicidad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué deseo puedes moderar para vivir con mayor sencillez y compartir lo que te sobra?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué deseo puedes moderar para vivir con mayor sencillez y compartir lo que te sobra?"
   },
   {
     "id": 8,
@@ -192,12 +199,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué acción correcta puede ayudarte hoy a conservar una conciencia tranquila?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué acción correcta puede ayudarte hoy a conservar una conciencia tranquila?"
   },
   {
     "id": 9,
@@ -215,12 +223,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "enfermedad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué emoción necesitas serenizar hoy mediante la pausa y la oración?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué emoción necesitas serenizar hoy mediante la pausa y la oración?"
   },
   {
     "id": 10,
@@ -242,12 +251,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cuál es el primer paso concreto que puedes cumplir hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué tarea puedes ordenar y realizar ahora con calma y atención?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué tarea puedes ordenar y realizar ahora con calma y atención?"
   },
   {
     "id": 11,
@@ -268,12 +278,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "espíritu"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿A quién puedes acercarte hoy con una amistad sincera y gentil?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿A quién puedes acercarte hoy con una amistad sincera y gentil?"
   },
   {
     "id": 12,
@@ -295,12 +306,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "tranquil"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes responder con bondad ante una ofensa sin repetir el mal recibido?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes responder con bondad ante una ofensa sin repetir el mal recibido?"
   },
   {
     "id": 13,
@@ -323,12 +335,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "persever"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué dificultad puedes confiar hoy con mayor firmeza en la ayuda divina?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué dificultad puedes confiar hoy con mayor firmeza en la ayuda divina?"
   },
   {
     "id": 14,
@@ -345,12 +358,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué pequeña acción puedes realizar hoy con grandeza interior?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué pequeña acción puedes realizar hoy con grandeza interior?"
   },
   {
     "id": 15,
@@ -373,12 +387,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "enseña"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué juicio ajeno puedes dejar pasar para permanecer fiel a quien eres?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué juicio ajeno puedes dejar pasar para permanecer fiel a quien eres?"
   },
   {
     "id": 16,
@@ -397,12 +412,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué palabra bondadosa puede reemplazar hoy una expresión áspera o inútil?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué palabra bondadosa puede reemplazar hoy una expresión áspera o inútil?"
   },
   {
     "id": 17,
@@ -424,12 +440,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "oración"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué pensamiento saludable deseas alimentar con constancia durante este día?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué pensamiento saludable deseas alimentar con constancia durante este día?"
   },
   {
     "id": 18,
@@ -451,12 +468,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "calma"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué rebeldía interior puedes transformar hoy en calma y aceptación consciente?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué rebeldía interior puedes transformar hoy en calma y aceptación consciente?"
   },
   {
     "id": 19,
@@ -475,12 +493,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "sabio"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿A quién puedes ofrecer comprensión y ayuda en lugar de crítica?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿A quién puedes ofrecer comprensión y ayuda en lugar de crítica?"
   },
   {
     "id": 20,
@@ -503,12 +522,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué error puedes reconocer y comenzar a corregir con serenidad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué error puedes reconocer y comenzar a corregir con serenidad?"
   },
   {
     "id": 21,
@@ -527,12 +547,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "tranquil"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Tu manera de amar libera y favorece a la persona amada o busca poseerla?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Tu manera de amar libera y favorece a la persona amada o busca poseerla?"
   },
   {
     "id": 22,
@@ -554,12 +575,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "amor"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué inseguridad puedes entregar hoy a la confianza para amar con más tranquilidad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué inseguridad puedes entregar hoy a la confianza para amar con más tranquilidad?"
   },
   {
     "id": 23,
@@ -582,12 +604,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué conversación puedes elegir hoy la serenidad antes que la necesidad de vencer?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué conversación puedes elegir hoy la serenidad antes que la necesidad de vencer?"
   },
   {
     "id": 24,
@@ -609,12 +632,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "actividad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué decisión sencilla puede favorecer hoy tu bienestar integral?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué descanso equilibrado necesita hoy tu cuerpo sin caer en la inactividad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué descanso equilibrado necesita hoy tu cuerpo sin caer en la inactividad?"
   },
   {
     "id": 25,
@@ -632,12 +656,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "orar"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes hablar hoy de alguien de una forma que ayude y no lastime?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes hablar hoy de alguien de una forma que ayude y no lastime?"
   },
   {
     "id": 26,
@@ -660,12 +685,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "hogar"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cómo puedes convertir una tarea cotidiana en servicio?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué compromiso presente merece tu constancia antes de buscar un cambio?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué compromiso presente merece tu constancia antes de buscar un cambio?"
   },
   {
     "id": 27,
@@ -688,12 +714,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "espíritu"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué momento puedes reservar hoy para orar con sinceridad y quietud?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué momento puedes reservar hoy para orar con sinceridad y quietud?"
   },
   {
     "id": 28,
@@ -715,12 +742,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué gesto de ternura y confianza puedes ofrecer hoy a un niño?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué gesto de ternura y confianza puedes ofrecer hoy a un niño?"
   },
   {
     "id": 29,
@@ -741,12 +769,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cómo puedes cuidar hoy uno de tus vínculos cercanos?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes expresar hoy gratitud y paciencia hacia una persona mayor?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes expresar hoy gratitud y paciencia hacia una persona mayor?"
   },
   {
     "id": 30,
@@ -765,12 +794,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué decisión sencilla puede favorecer hoy tu bienestar integral?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué hábito que limita tu libertad puedes comenzar a transformar hoy?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué hábito que limita tu libertad puedes comenzar a transformar hoy?"
   },
   {
     "id": 31,
@@ -793,12 +823,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "voluntad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué conflicto puedes ayudar a desactivar mediante una actitud pacífica?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué conflicto puedes ayudar a desactivar mediante una actitud pacífica?"
   },
   {
     "id": 32,
@@ -810,12 +841,13 @@ window.MENSAJES_VIDA_FELIZ = [
     "temasSecundarios": [],
     "palabrasClave": [],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué acción de hoy te acerca a una vida con mayor propósito?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué palabra de esperanza puedes ofrecer hoy a quien atraviesa una dificultad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué palabra de esperanza puedes ofrecer hoy a quien atraviesa una dificultad?"
   },
   {
     "id": 33,
@@ -834,12 +866,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "existencia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿A quién debes agradecer hoy por una ayuda recibida en el momento oportuno?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿A quién debes agradecer hoy por una ayuda recibida en el momento oportuno?"
   },
   {
     "id": 34,
@@ -859,12 +892,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "felicidad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes llevar alegría serena a tus gestos sin dejar de actuar con responsabilidad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes llevar alegría serena a tus gestos sin dejar de actuar con responsabilidad?"
   },
   {
     "id": 35,
@@ -885,12 +919,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "vicio"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué servicio desinteresado puedes ofrecer hoy sin esperar reconocimiento?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué servicio desinteresado puedes ofrecer hoy sin esperar reconocimiento?"
   },
   {
     "id": 36,
@@ -913,12 +948,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "servicio"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué tarea sencilla puedes realizar hoy con respeto, orden y agrado?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué tarea sencilla puedes realizar hoy con respeto, orden y agrado?"
   },
   {
     "id": 37,
@@ -935,12 +971,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué aspecto de tu vida necesitas elegir hoy la honestidad completa?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué aspecto de tu vida necesitas elegir hoy la honestidad completa?"
   },
   {
     "id": 38,
@@ -957,12 +994,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "venganza"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes expresar una verdad necesaria sin convertirla en una herida?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes expresar una verdad necesaria sin convertirla en una herida?"
   },
   {
     "id": 39,
@@ -984,12 +1022,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "salud"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿A qué persona que vive una situación difícil puedes acercarte hoy con amistad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿A qué persona que vive una situación difícil puedes acercarte hoy con amistad?"
   },
   {
     "id": 40,
@@ -1008,12 +1047,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué acusación puedes abstenerte de repetir mientras desconoces toda la historia?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué acusación puedes abstenerte de repetir mientras desconoces toda la historia?"
   },
   {
     "id": 41,
@@ -1034,12 +1074,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "tarea"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué paso concreto puedes dar hoy para reparar un error sin quedarte en el remordimiento?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué paso concreto puedes dar hoy para reparar un error sin quedarte en el remordimiento?"
   },
   {
     "id": 42,
@@ -1061,12 +1102,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "escucha"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué espacio de silencio puedes crear hoy para recuperar tu quietud interior?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué espacio de silencio puedes crear hoy para recuperar tu quietud interior?"
   },
   {
     "id": 43,
@@ -1086,12 +1128,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "salud"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué parte de tu felicidad puedes comenzar a cultivar dentro de ti y no fuera?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué parte de tu felicidad puedes comenzar a cultivar dentro de ti y no fuera?"
   },
   {
     "id": 44,
@@ -1111,12 +1154,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué cuidado respetuoso puedes ofrecerte hoy como expresión de amor propio?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué cuidado respetuoso puedes ofrecerte hoy como expresión de amor propio?"
   },
   {
     "id": 45,
@@ -1139,12 +1183,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "enseña"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué atención necesita hoy tu cuerpo para servir mejor a tu crecimiento interior?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué atención necesita hoy tu cuerpo para servir mejor a tu crecimiento interior?"
   },
   {
     "id": 46,
@@ -1166,12 +1211,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "existencia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué decisión sencilla puede favorecer hoy tu bienestar integral?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué elección alimentaria puedes hacer hoy con equilibrio, gratitud y moderación?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué elección alimentaria puedes hacer hoy con equilibrio, gratitud y moderación?"
   },
   {
     "id": 47,
@@ -1189,12 +1235,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "armonía"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué preocupación futura puedes soltar para vivir con más armonía el momento presente?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué preocupación futura puedes soltar para vivir con más armonía el momento presente?"
   },
   {
     "id": 48,
@@ -1209,12 +1256,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "enseña"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué enseñanza de este mensaje puedes aplicar de inmediato?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿A quién necesitas escuchar hoy sin interrumpir ni apresurar una conclusión?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿A quién necesitas escuchar hoy sin interrumpir ni apresurar una conclusión?"
   },
   {
     "id": 49,
@@ -1234,12 +1282,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué comentario negativo puedes detener hoy antes de que cause daño?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué comentario negativo puedes detener hoy antes de que cause daño?"
   },
   {
     "id": 50,
@@ -1262,12 +1311,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "vicio"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cuál es el primer paso concreto que puedes cumplir hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué pequeño hábito puedes entrenar hoy para fortalecer tu voluntad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué pequeño hábito puedes entrenar hoy para fortalecer tu voluntad?"
   },
   {
     "id": 51,
@@ -1289,12 +1339,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "rencor"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué rencor puedes dejar de alimentar para proteger tu paz y tu salud interior?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué rencor puedes dejar de alimentar para proteger tu paz y tu salud interior?"
   },
   {
     "id": 52,
@@ -1313,12 +1364,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué resentimiento puedes comenzar a soltar hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué recuerdo doloroso puedes comenzar a liberar mediante un perdón más verdadero?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué recuerdo doloroso puedes comenzar a liberar mediante un perdón más verdadero?"
   },
   {
     "id": 53,
@@ -1341,12 +1393,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "cuerpo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué idea luminosa puedes elegir hoy para ocupar el lugar de un pensamiento dañino?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué idea luminosa puedes elegir hoy para ocupar el lugar de un pensamiento dañino?"
   },
   {
     "id": 54,
@@ -1366,12 +1419,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "evolución"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes ser bondadoso hoy sin renunciar a tu dignidad ni a tus límites?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes ser bondadoso hoy sin renunciar a tu dignidad ni a tus límites?"
   },
   {
     "id": 55,
@@ -1391,12 +1445,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "cuerpo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué placer momentáneo conviene rechazar para conservar la paz de tu conciencia?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué placer momentáneo conviene rechazar para conservar la paz de tu conciencia?"
   },
   {
     "id": 56,
@@ -1410,12 +1465,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué ventaja injusta necesitas descartar para no construir tu bienestar sobre el dolor ajeno?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué ventaja injusta necesitas descartar para no construir tu bienestar sobre el dolor ajeno?"
   },
   {
     "id": 57,
@@ -1429,12 +1485,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "violencia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes usar hoy tu energía con firmeza sin caer en agresividad o orgullo?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes usar hoy tu energía con firmeza sin caer en agresividad o orgullo?"
   },
   {
     "id": 58,
@@ -1448,12 +1505,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "silencio"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué apoyo sencillo puedes ofrecer a alguien que se siente débil o inseguro?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué apoyo sencillo puedes ofrecer a alguien que se siente débil o inseguro?"
   },
   {
     "id": 59,
@@ -1467,12 +1525,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "prójimo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué dificultad puedes enfrentar hoy con ánimo sin abandonar el bien que realizas?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué dificultad puedes enfrentar hoy con ánimo sin abandonar el bien que realizas?"
   },
   {
     "id": 60,
@@ -1491,12 +1550,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "medita"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué cambiaría en tus prioridades si vivieras este día con conciencia de su brevedad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué cambiaría en tus prioridades si vivieras este día con conciencia de su brevedad?"
   },
   {
     "id": 61,
@@ -1513,12 +1573,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "enseña"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué bien material puedes usar hoy con gratitud sin convertirte en su esclavo?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué bien material puedes usar hoy con gratitud sin convertirte en su esclavo?"
   },
   {
     "id": 62,
@@ -1539,12 +1600,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "evolución"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué enseñanza de este mensaje puedes aplicar de inmediato?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué experiencia pasada puede ayudarte hoy a decidir con más calma y sabiduría?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué experiencia pasada puede ayudarte hoy a decidir con más calma y sabiduría?"
   },
   {
     "id": 63,
@@ -1567,12 +1629,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué don cotidiano de tu cuerpo o de la vida puedes valorar antes de perderlo?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué don cotidiano de tu cuerpo o de la vida puedes valorar antes de perderlo?"
   },
   {
     "id": 64,
@@ -1594,12 +1657,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué momento puedes dedicar hoy a reencontrarte con la naturaleza y contigo mismo?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué momento puedes dedicar hoy a reencontrarte con la naturaleza y contigo mismo?"
   },
   {
     "id": 65,
@@ -1616,12 +1680,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "enseña"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué asunto necesitas abandonar un extremo y recuperar una posición equilibrada?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué asunto necesitas abandonar un extremo y recuperar una posición equilibrada?"
   },
   {
     "id": 66,
@@ -1644,12 +1709,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "crecimiento"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué idea nueva puedes escuchar hoy con apertura antes de aceptarla o rechazarla?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué idea nueva puedes escuchar hoy con apertura antes de aceptarla o rechazarla?"
   },
   {
     "id": 67,
@@ -1672,12 +1738,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "deber"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué influencia en tus lecturas, conversaciones o entretenimientos conviene elegir con más cuidado?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué influencia en tus lecturas, conversaciones o entretenimientos conviene elegir con más cuidado?"
   },
   {
     "id": 68,
@@ -1695,12 +1762,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué enseñanza de este mensaje puedes aplicar de inmediato?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué límite de tu conocimiento puedes reconocer hoy con honestidad y disposición para aprender?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué límite de tu conocimiento puedes reconocer hoy con honestidad y disposición para aprender?"
   },
   {
     "id": 69,
@@ -1723,12 +1791,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "reencarn"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cómo puedes cuidar hoy uno de tus vínculos cercanos?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué ejemplo de paz y dignidad estás ofreciendo en tu hogar a quienes aprenden de ti?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué ejemplo de paz y dignidad estás ofreciendo en tu hogar a quienes aprenden de ti?"
   },
   {
     "id": 70,
@@ -1748,12 +1817,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "experiencia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué consecuencia de tus propias elecciones puedes asumir hoy como una oportunidad de evolución?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué consecuencia de tus propias elecciones puedes asumir hoy como una oportunidad de evolución?"
   },
   {
     "id": 71,
@@ -1774,12 +1844,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "voluntad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué momento puedes recordar hoy que no estás solo y que el amor de Dios te rodea?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué momento puedes recordar hoy que no estás solo y que el amor de Dios te rodea?"
   },
   {
     "id": 72,
@@ -1798,12 +1869,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "dios"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué aprendizaje puede estar ofreciéndote la dificultad que hoy atraviesas?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué aprendizaje puede estar ofreciéndote la dificultad que hoy atraviesas?"
   },
   {
     "id": 73,
@@ -1826,12 +1898,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "perdón"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué herida interior necesita hoy paciencia, perdón y confianza para comenzar a sanar?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué herida interior necesita hoy paciencia, perdón y confianza para comenzar a sanar?"
   },
   {
     "id": 74,
@@ -1853,12 +1926,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "humor"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cuál es el primer paso concreto que puedes cumplir hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué tarea inconclusa puedes aceptar sin enfado y retomar con fidelidad cuando sea posible?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué tarea inconclusa puedes aceptar sin enfado y retomar con fidelidad cuando sea posible?"
   },
   {
     "id": 75,
@@ -1877,12 +1951,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "humor"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué resentimiento puedes comenzar a soltar hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué resentimiento puedes soltar para caminar con un corazón más ligero?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué resentimiento puedes soltar para caminar con un corazón más ligero?"
   },
   {
     "id": 76,
@@ -1903,12 +1978,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué queja puedes transformar hoy en una acción concreta de mejoramiento personal?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué queja puedes transformar hoy en una acción concreta de mejoramiento personal?"
   },
   {
     "id": 77,
@@ -1925,12 +2001,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "amistad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cuál es el primer paso concreto que puedes cumplir hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué belleza puedes decidir ver hoy aun en medio de circunstancias imperfectas?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué belleza puedes decidir ver hoy aun en medio de circunstancias imperfectas?"
   },
   {
     "id": 78,
@@ -1945,12 +2022,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "seren"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué obstáculo puedes rodear con serenidad en lugar de detenerte ante él?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué obstáculo puedes rodear con serenidad en lugar de detenerte ante él?"
   },
   {
     "id": 79,
@@ -1970,12 +2048,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "felicidad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes convertir una de tus horas de hoy en una verdadera bendición?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes convertir una de tus horas de hoy en una verdadera bendición?"
   },
   {
     "id": 80,
@@ -1993,12 +2072,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "ayuda"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué pequeño gesto de amor puede mejorar hoy el día de otra persona?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué pequeño gesto de amor puede mejorar hoy el día de otra persona?"
   },
   {
     "id": 81,
@@ -2021,12 +2101,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "seren"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué inquietud puedes confiar a Dios para que tu corazón recupere la calma?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué inquietud puedes confiar a Dios para que tu corazón recupere la calma?"
   },
   {
     "id": 82,
@@ -2047,12 +2128,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "medita"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cuál es el primer paso concreto que puedes cumplir hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué compromiso puedes honrar hoy con puntualidad, presencia y palabra responsable?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué compromiso puedes honrar hoy con puntualidad, presencia y palabra responsable?"
   },
   {
     "id": 83,
@@ -2066,12 +2148,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "dios"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué verdad sobre ti puedes aceptar y reparar sin dejarte arrastrar por la acusación?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué verdad sobre ti puedes aceptar y reparar sin dejarte arrastrar por la acusación?"
   },
   {
     "id": 84,
@@ -2093,12 +2176,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué aspecto de ti merece hoy una observación sincera y compasiva?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué compañía fortalece tus mejores valores y cuál conviene mantener a prudente distancia?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué compañía fortalece tus mejores valores y cuál conviene mantener a prudente distancia?"
   },
   {
     "id": 85,
@@ -2121,12 +2205,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "consciencia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cuál es el primer paso concreto que puedes cumplir hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué actividad puedes comenzar ahora y concluir paso a paso con disciplina?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué actividad puedes comenzar ahora y concluir paso a paso con disciplina?"
   },
   {
     "id": 86,
@@ -2149,12 +2234,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "envidia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué emoción necesitas cuidar hoy para favorecer tu salud física y espiritual?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué emoción necesitas cuidar hoy para favorecer tu salud física y espiritual?"
   },
   {
     "id": 87,
@@ -2174,12 +2260,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué enseñanza de este mensaje puedes aplicar de inmediato?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué consejo recibido puedes examinar con humildad antes de decidir?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué consejo recibido puedes examinar con humildad antes de decidir?"
   },
   {
     "id": 88,
@@ -2200,12 +2287,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué problema personal puedes afrontar hoy sin descargar su peso injustamente sobre otros?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué problema personal puedes afrontar hoy sin descargar su peso injustamente sobre otros?"
   },
   {
     "id": 89,
@@ -2222,12 +2310,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué crítica puedes reemplazar hoy por una acción útil y constructiva?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué crítica puedes reemplazar hoy por una acción útil y constructiva?"
   },
   {
     "id": 90,
@@ -2250,12 +2339,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cómo puedes convertir una tarea cotidiana en servicio?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué vínculo con tu familia o comunidad puedes fortalecer hoy para no aislarte?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué vínculo con tu familia o comunidad puedes fortalecer hoy para no aislarte?"
   },
   {
     "id": 91,
@@ -2275,12 +2365,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "cuerpo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué valor espiritual deseas cultivar hoy pensando en la continuidad de la vida?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué valor espiritual deseas cultivar hoy pensando en la continuidad de la vida?"
   },
   {
     "id": 92,
@@ -2298,12 +2389,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué placer sencillo puedes disfrutar sin comprometer tu tranquilidad futura?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué placer sencillo puedes disfrutar sin comprometer tu tranquilidad futura?"
   },
   {
     "id": 93,
@@ -2325,12 +2417,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "realización"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué actitud optimista puede mejorar hoy la forma en que emprendes una tarea?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué actitud optimista puede mejorar hoy la forma en que emprendes una tarea?"
   },
   {
     "id": 94,
@@ -2353,12 +2446,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué alimento espiritual puedes ofrecer hoy a tu alma además de atender el cuerpo?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué alimento espiritual puedes ofrecer hoy a tu alma además de atender el cuerpo?"
   },
   {
     "id": 95,
@@ -2377,12 +2471,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "escucha"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué decisión necesitas armonizar mejor la razón con el sentimiento?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué decisión necesitas armonizar mejor la razón con el sentimiento?"
   },
   {
     "id": 96,
@@ -2399,12 +2494,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "cuerpo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes cuidarte y presentarte hoy con sencillez sin vivir para la apariencia?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes cuidarte y presentarte hoy con sencillez sin vivir para la apariencia?"
   },
   {
     "id": 97,
@@ -2424,12 +2520,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "felicidad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes vivir tu propio dolor sin convertirlo en amargura para quienes te rodean?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes vivir tu propio dolor sin convertirlo en amargura para quienes te rodean?"
   },
   {
     "id": 98,
@@ -2450,12 +2547,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "salud"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué cualidad positiva puedes buscar hoy en una persona que te resulta difícil?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué cualidad positiva puedes buscar hoy en una persona que te resulta difícil?"
   },
   {
     "id": 99,
@@ -2477,12 +2575,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué reacción violenta puedes interrumpir hoy mediante prudencia, amor y paz?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué reacción violenta puedes interrumpir hoy mediante prudencia, amor y paz?"
   },
   {
     "id": 100,
@@ -2504,12 +2603,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué conversación puedes bajar el tono para ser realmente escuchado?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué conversación puedes bajar el tono para ser realmente escuchado?"
   },
   {
     "id": 101,
@@ -2528,12 +2628,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "existencia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué decisión requiere hoy serenidad antes de actuar con prisa?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué decisión requiere hoy serenidad antes de actuar con prisa?"
   },
   {
     "id": 102,
@@ -2556,12 +2657,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "espíritu"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué señal de cansancio interior te invita a reorganizar tu vida y recuperar equilibrio?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué señal de cansancio interior te invita a reorganizar tu vida y recuperar equilibrio?"
   },
   {
     "id": 103,
@@ -2584,12 +2686,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "escucha"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué tiempo concreto reservarás hoy para atender también tu vida espiritual?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué tiempo concreto reservarás hoy para atender también tu vida espiritual?"
   },
   {
     "id": 104,
@@ -2610,12 +2713,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué comparación puedes abandonar para alegrarte sinceramente por el bien ajeno?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué comparación puedes abandonar para alegrarte sinceramente por el bien ajeno?"
   },
   {
     "id": 105,
@@ -2637,12 +2741,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "labor"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué contenido digno puedes elegir hoy para ocupar tus espacios mentales?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué contenido digno puedes elegir hoy para ocupar tus espacios mentales?"
   },
   {
     "id": 106,
@@ -2665,12 +2770,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué luz interior puedes encender hoy para no permanecer atrapado en la tristeza?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué luz interior puedes encender hoy para no permanecer atrapado en la tristeza?"
   },
   {
     "id": 107,
@@ -2692,12 +2798,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "sabio"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué disputa puedes dejar pasar para conservar una paz más valiosa que tener la razón?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué disputa puedes dejar pasar para conservar una paz más valiosa que tener la razón?"
   },
   {
     "id": 108,
@@ -2713,12 +2820,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "prójimo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿A quién puedes ofrecer hoy una presencia amiga que alivie su soledad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿A quién puedes ofrecer hoy una presencia amiga que alivie su soledad?"
   },
   {
     "id": 109,
@@ -2741,12 +2849,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "trabajo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes tratar con mayor gentileza a quienes colaboran contigo cada día?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes tratar con mayor gentileza a quienes colaboran contigo cada día?"
   },
   {
     "id": 110,
@@ -2765,12 +2874,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿A quién puedes conceder una nueva oportunidad sin dejar que el orgullo cierre el camino?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿A quién puedes conceder una nueva oportunidad sin dejar que el orgullo cierre el camino?"
   },
   {
     "id": 111,
@@ -2791,12 +2901,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué aspecto de tu propia conducta necesitas revisar antes de atribuir el problema a otro?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué aspecto de tu propia conducta necesitas revisar antes de atribuir el problema a otro?"
   },
   {
     "id": 112,
@@ -2816,12 +2927,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "ira"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cuál es el primer paso concreto que puedes cumplir hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué lectura breve puede darte hoy orientación, consuelo o inspiración?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué lectura breve puede darte hoy orientación, consuelo o inspiración?"
   },
   {
     "id": 113,
@@ -2842,12 +2954,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué circunstancia puedes sostener la esperanza aun cuando no veas todavía la salida?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué circunstancia puedes sostener la esperanza aun cuando no veas todavía la salida?"
   },
   {
     "id": 114,
@@ -2868,12 +2981,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "cuerpo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué valor duradero deseas sembrar hoy mientras dispones de tiempo y energía?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué valor duradero deseas sembrar hoy mientras dispones de tiempo y energía?"
   },
   {
     "id": 115,
@@ -2895,12 +3009,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "actividad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cuál es el primer paso concreto que puedes cumplir hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cuál es la primera tarea sencilla que puedes iniciar ahora sin seguir aplazándola?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cuál es la primera tarea sencilla que puedes iniciar ahora sin seguir aplazándola?"
   },
   {
     "id": 116,
@@ -2922,12 +3037,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "interior"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué parte pequeña del bien del mundo está hoy realmente a tu alcance?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué parte pequeña del bien del mundo está hoy realmente a tu alcance?"
   },
   {
     "id": 117,
@@ -2950,12 +3066,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "anciano"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué instante de belleza puedes contemplar hoy sin prisa ni distracción?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué instante de belleza puedes contemplar hoy sin prisa ni distracción?"
   },
   {
     "id": 118,
@@ -2977,12 +3094,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "compañero"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué persona puedes aceptar hoy con más comprensión y menos exigencias?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué persona puedes aceptar hoy con más comprensión y menos exigencias?"
   },
   {
     "id": 119,
@@ -2999,12 +3117,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "sabio"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué acción presente puede convertirse en una buena semilla para tu futuro?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué acción presente puede convertirse en una buena semilla para tu futuro?"
   },
   {
     "id": 120,
@@ -3021,12 +3140,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué ejemplo deseas ofrecer hoy a quienes observan silenciosamente tu conducta?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué ejemplo deseas ofrecer hoy a quienes observan silenciosamente tu conducta?"
   },
   {
     "id": 121,
@@ -3049,12 +3169,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué enseñanza de este mensaje puedes aplicar de inmediato?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué puedes aprender hoy si escuchas hasta el final antes de responder?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué puedes aprender hoy si escuchas hasta el final antes de responder?"
   },
   {
     "id": 122,
@@ -3075,12 +3196,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "imperfecciones"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué situación puedes mostrarte tal como eres sin exagerarte ni disminuirte?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué situación puedes mostrarte tal como eres sin exagerarte ni disminuirte?"
   },
   {
     "id": 123,
@@ -3102,12 +3224,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cómo puedes convertir una tarea cotidiana en servicio?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes dignificar hoy una labor que otros consideran humilde?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes dignificar hoy una labor que otros consideran humilde?"
   },
   {
     "id": 124,
@@ -3130,12 +3253,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "perdon"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué triunfo ajeno puedes celebrar para transformar el despecho en fraternidad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué triunfo ajeno puedes celebrar para transformar el despecho en fraternidad?"
   },
   {
     "id": 125,
@@ -3158,12 +3282,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "progreso"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué enseñanza de este mensaje puedes aplicar de inmediato?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué hábito de lectura o estudio puedes sostener desde hoy con constancia?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué hábito de lectura o estudio puedes sostener desde hoy con constancia?"
   },
   {
     "id": 126,
@@ -3180,12 +3305,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "interior"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué preocupación puedes dejar reposar durante unos minutos de silencio interior?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué preocupación puedes dejar reposar durante unos minutos de silencio interior?"
   },
   {
     "id": 127,
@@ -3206,12 +3332,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué ofensa puedes dejar en el olvido para no permitir que arruine tu día?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué ofensa puedes dejar en el olvido para no permitir que arruine tu día?"
   },
   {
     "id": 128,
@@ -3232,12 +3359,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "humor"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes dejar brillar hoy la luz del bien que existe dentro de ti?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes dejar brillar hoy la luz del bien que existe dentro de ti?"
   },
   {
     "id": 129,
@@ -3251,12 +3379,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué relación o situación todavía puedes intentar recomponer con sinceridad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué relación o situación todavía puedes intentar recomponer con sinceridad?"
   },
   {
     "id": 130,
@@ -3279,12 +3408,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "seren"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cuál es el primer paso concreto que puedes cumplir hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes demostrar hoy respeto por el tiempo de quien depende de ti?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes demostrar hoy respeto por el tiempo de quien depende de ti?"
   },
   {
     "id": 131,
@@ -3307,12 +3437,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "ira"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué dificultad puedes atravesar hoy refugiándote en una oración confiada?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué dificultad puedes atravesar hoy refugiándote en una oración confiada?"
   },
   {
     "id": 132,
@@ -3335,12 +3466,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "progreso"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué pérdida o cambio doloroso puedes comenzar a transformar en aprendizaje?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué pérdida o cambio doloroso puedes comenzar a transformar en aprendizaje?"
   },
   {
     "id": 133,
@@ -3358,12 +3490,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "crecimiento"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué oportunidad de crecimiento interior no conviene dejar pasar hoy?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué oportunidad de crecimiento interior no conviene dejar pasar hoy?"
   },
   {
     "id": 134,
@@ -3381,12 +3514,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué enseñanza de este mensaje puedes aplicar de inmediato?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué error reciente puedes convertir en una lección para actuar mejor la próxima vez?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué error reciente puedes convertir en una lección para actuar mejor la próxima vez?"
   },
   {
     "id": 135,
@@ -3406,12 +3540,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "convivencia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué recurso, tiempo o capacidad puedes compartir hoy de manera solidaria?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué recurso, tiempo o capacidad puedes compartir hoy de manera solidaria?"
   },
   {
     "id": 136,
@@ -3432,12 +3567,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "produc"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué resentimiento puedes comenzar a soltar hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Con quién necesitas practicar hoy la misma tolerancia que esperas recibir?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Con quién necesitas practicar hoy la misma tolerancia que esperas recibir?"
   },
   {
     "id": 137,
@@ -3459,12 +3595,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "compañero"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué prueba personal puedes asumir con fe sin exigir que otros la vivan por ti?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué prueba personal puedes asumir con fe sin exigir que otros la vivan por ti?"
   },
   {
     "id": 138,
@@ -3486,12 +3623,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "escucha"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué confidencia o asunto ajeno necesitas resguardar hoy con discreción y nobleza?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué confidencia o asunto ajeno necesitas resguardar hoy con discreción y nobleza?"
   },
   {
     "id": 139,
@@ -3508,12 +3646,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes ofrecer una verdad que ilumine sin herir ni humillar?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes ofrecer una verdad que ilumine sin herir ni humillar?"
   },
   {
     "id": 140,
@@ -3534,12 +3673,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes perseverar hoy en el amor aunque la respuesta no llegue de inmediato?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes perseverar hoy en el amor aunque la respuesta no llegue de inmediato?"
   },
   {
     "id": 141,
@@ -3562,12 +3702,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "auto"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué emoción puedes expresar hoy con equilibrio en lugar de exagerarla o esconderla?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué emoción puedes expresar hoy con equilibrio en lugar de exagerarla o esconderla?"
   },
   {
     "id": 142,
@@ -3588,12 +3729,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué necesidad real puedes reconocer para dejar de perseguir excesos que no te hacen feliz?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué necesidad real puedes reconocer para dejar de perseguir excesos que no te hacen feliz?"
   },
   {
     "id": 143,
@@ -3615,12 +3757,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "ofensa"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué aspecto de ti merece hoy una observación sincera y compasiva?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué verdad necesitas comunicar hoy después de ponerte en el lugar del otro?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué verdad necesitas comunicar hoy después de ponerte en el lugar del otro?"
   },
   {
     "id": 144,
@@ -3641,12 +3784,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué decisión puedes tomar hoy evitando que tu beneficio cause daño a alguien?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué decisión puedes tomar hoy evitando que tu beneficio cause daño a alguien?"
   },
   {
     "id": 145,
@@ -3669,12 +3813,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "padre"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cuál es el primer paso concreto que puedes cumplir hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué tarea de la vida necesitas participar activamente en vez de limitarte a observar?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué tarea de la vida necesitas participar activamente en vez de limitarte a observar?"
   },
   {
     "id": 146,
@@ -3696,12 +3841,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "enfermedad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué irritación puedes reconocer a tiempo antes de que contamine tus relaciones?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué irritación puedes reconocer a tiempo antes de que contamine tus relaciones?"
   },
   {
     "id": 147,
@@ -3724,12 +3870,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "enseña"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cómo puedes convertir una tarea cotidiana en servicio?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué proyecto merece hoy un nuevo intento con la experiencia adquirida?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué proyecto merece hoy un nuevo intento con la experiencia adquirida?"
   },
   {
     "id": 148,
@@ -3750,12 +3897,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué sufrimiento puedes recibir con dignidad mientras buscas el aprendizaje que contiene?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué sufrimiento puedes recibir con dignidad mientras buscas el aprendizaje que contiene?"
   },
   {
     "id": 149,
@@ -3778,12 +3926,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "destino"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué circunstancia que no puedes cambiar necesitas confiar hoy a la dirección de Dios?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué circunstancia que no puedes cambiar necesitas confiar hoy a la dirección de Dios?"
   },
   {
     "id": 150,
@@ -3802,12 +3951,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "emoción"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes responder con elevación a quien actúa desde el egoísmo o la agresión?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes responder con elevación a quien actúa desde el egoísmo o la agresión?"
   },
   {
     "id": 151,
@@ -3828,12 +3978,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "emoción"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué imagen o deseo interior conviene orientar hoy hacia algo noble y saludable?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué imagen o deseo interior conviene orientar hoy hacia algo noble y saludable?"
   },
   {
     "id": 152,
@@ -3852,12 +4003,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "oración"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué anhelo puedes esperar con calma sin sufrir por adelantado?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué anhelo puedes esperar con calma sin sufrir por adelantado?"
   },
   {
     "id": 153,
@@ -3878,12 +4030,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "vicio"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué provocación puedes dejar pasar hoy para proteger tu equilibrio y tus valores?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué provocación puedes dejar pasar hoy para proteger tu equilibrio y tus valores?"
   },
   {
     "id": 154,
@@ -3902,12 +4055,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "salud"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué propósito bueno merece tu fidelidad aunque otros intenten desanimarte?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué propósito bueno merece tu fidelidad aunque otros intenten desanimarte?"
   },
   {
     "id": 155,
@@ -3930,12 +4084,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "experiencia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué experiencia propia puede recordarte hoy por qué conviene alejarte de lo que te hace daño?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué experiencia propia puede recordarte hoy por qué conviene alejarte de lo que te hace daño?"
   },
   {
     "id": 156,
@@ -3957,12 +4112,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "hábito"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cómo puedes convertir una tarea cotidiana en servicio?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué pequeña mentira puedes evitar hoy para fortalecer una vida verdaderamente honesta?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué pequeña mentira puedes evitar hoy para fortalecer una vida verdaderamente honesta?"
   },
   {
     "id": 157,
@@ -3984,12 +4140,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "convivencia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué espacio puedes abrir hoy para que la oración renueve tus fuerzas y tu paz?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué espacio puedes abrir hoy para que la oración renueve tus fuerzas y tu paz?"
   },
   {
     "id": 158,
@@ -4010,12 +4167,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "salud"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué ganancia dudosa debes rechazar para conservar una conciencia limpia?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué ganancia dudosa debes rechazar para conservar una conciencia limpia?"
   },
   {
     "id": 159,
@@ -4036,12 +4194,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "crecimiento"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué cambio interior necesitas sostener aunque al principio todo parezca más difícil?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué cambio interior necesitas sostener aunque al principio todo parezca más difícil?"
   },
   {
     "id": 160,
@@ -4061,12 +4220,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué enseñanza de este mensaje puedes aplicar de inmediato?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué minutos puedes reservar hoy para revisar tu rumbo y reencontrarte contigo mismo?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué minutos puedes reservar hoy para revisar tu rumbo y reencontrarte contigo mismo?"
   },
   {
     "id": 161,
@@ -4086,12 +4246,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "reencarn"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué paso pequeño puedes dar hoy confiando en el destino de crecimiento que te espera?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué paso pequeño puedes dar hoy confiando en el destino de crecimiento que te espera?"
   },
   {
     "id": 162,
@@ -4110,12 +4271,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "pesimismo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué influencia pesimista necesitas limitar para conservar viva tu propia luz?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué influencia pesimista necesitas limitar para conservar viva tu propia luz?"
   },
   {
     "id": 163,
@@ -4134,12 +4296,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "crecimiento"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué aspecto de ti merece hoy una observación sincera y compasiva?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué experiencia de hoy puedes transformar en conocimiento sobre quien realmente eres?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué experiencia de hoy puedes transformar en conocimiento sobre quien realmente eres?"
   },
   {
     "id": 164,
@@ -4158,12 +4321,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "responsabilidad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué responsabilidad propia puedes asumir antes de buscar culpables fuera de ti?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué responsabilidad propia puedes asumir antes de buscar culpables fuera de ti?"
   },
   {
     "id": 165,
@@ -4186,12 +4350,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "emoción"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué decisión sencilla puede favorecer hoy tu bienestar integral?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué pensamiento saludable puedes repetir hoy para favorecer tu bienestar integral?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué pensamiento saludable puedes repetir hoy para favorecer tu bienestar integral?"
   },
   {
     "id": 166,
@@ -4203,12 +4368,13 @@ window.MENSAJES_VIDA_FELIZ = [
     "temasSecundarios": [],
     "palabrasClave": [],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué acción de hoy te acerca a una vida con mayor propósito?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes servir con sencillez sin creer que todo depende únicamente de ti?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes servir con sencillez sin creer que todo depende únicamente de ti?"
   },
   {
     "id": 167,
@@ -4231,12 +4397,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "vicio"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué servicio silencioso puedes realizar hoy sin necesidad de mostrarlo?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué servicio silencioso puedes realizar hoy sin necesidad de mostrarlo?"
   },
   {
     "id": 168,
@@ -4251,12 +4418,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "seren"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué intriga puedes detener hoy negándote a recibirla o transmitirla?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué intriga puedes detener hoy negándote a recibirla o transmitirla?"
   },
   {
     "id": 169,
@@ -4279,12 +4447,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "cuerpo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué prioridad de tu vida se vuelve más clara al recordar que el tiempo corporal es limitado?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué prioridad de tu vida se vuelve más clara al recordar que el tiempo corporal es limitado?"
   },
   {
     "id": 170,
@@ -4306,12 +4475,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "felicidad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué actividad puedes realizar hoy con más calma para disfrutar también del camino?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué actividad puedes realizar hoy con más calma para disfrutar también del camino?"
   },
   {
     "id": 171,
@@ -4332,12 +4502,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "aprender"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cuál es el primer paso concreto que puedes cumplir hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué hábito necesita hoy el freno consciente de una voluntad bien dirigida?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué hábito necesita hoy el freno consciente de una voluntad bien dirigida?"
   },
   {
     "id": 172,
@@ -4356,12 +4527,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "espíritu"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué conocimiento puedes comenzar o compartir hoy para multiplicar sus beneficios?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué conocimiento puedes comenzar o compartir hoy para multiplicar sus beneficios?"
   },
   {
     "id": 173,
@@ -4381,12 +4553,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "tarea"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿A quién puedes tratar hoy con cortesía, gratitud y consideración sincera?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿A quién puedes tratar hoy con cortesía, gratitud y consideración sincera?"
   },
   {
     "id": 174,
@@ -4406,12 +4579,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué desafío puedes enfrentar con valor sereno en lugar de actuar con temeridad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué desafío puedes enfrentar con valor sereno en lugar de actuar con temeridad?"
   },
   {
     "id": 175,
@@ -4432,12 +4606,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué enseñanza de este mensaje puedes aplicar de inmediato?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué información ajena debes guardar hoy hasta comprenderla y tratarla con bondad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué información ajena debes guardar hoy hasta comprenderla y tratarla con bondad?"
   },
   {
     "id": 176,
@@ -4459,12 +4634,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué resentimiento puedes comenzar a soltar hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes cuidar hoy tu presentación personal con sencillez, higiene y respeto?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes cuidar hoy tu presentación personal con sencillez, higiene y respeto?"
   },
   {
     "id": 177,
@@ -4482,12 +4658,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿A quién puedes escuchar hoy hasta el final para comprender mejor lo que intenta expresar?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿A quién puedes escuchar hoy hasta el final para comprender mejor lo que intenta expresar?"
   },
   {
     "id": 178,
@@ -4509,12 +4686,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué preocupación anticipada puedes soltar hoy para volver a la calma y la confianza?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué preocupación anticipada puedes soltar hoy para volver a la calma y la confianza?"
   },
   {
     "id": 179,
@@ -4535,12 +4713,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "produc"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué posesión ajena puedes dejar de codiciar para valorar más lo que ya tienes?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué posesión ajena puedes dejar de codiciar para valorar más lo que ya tienes?"
   },
   {
     "id": 180,
@@ -4561,12 +4740,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "realización"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes irradiar hoy tu fe mediante una sonrisa, una palabra o una actitud luminosa?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes irradiar hoy tu fe mediante una sonrisa, una palabra o una actitud luminosa?"
   },
   {
     "id": 181,
@@ -4589,12 +4769,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué ser o aspecto de la creación puedes amar hoy de una manera más consciente?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué ser o aspecto de la creación puedes amar hoy de una manera más consciente?"
   },
   {
     "id": 182,
@@ -4616,12 +4797,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "ira"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué tendencia interior necesitas fortalecer hoy para que el amor venza al egoísmo?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué tendencia interior necesitas fortalecer hoy para que el amor venza al egoísmo?"
   },
   {
     "id": 183,
@@ -4644,12 +4826,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "fe"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué resentimiento puedes comenzar a soltar hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué ofensa puedes disculpar sin esperar primero una explicación del otro?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué ofensa puedes disculpar sin esperar primero una explicación del otro?"
   },
   {
     "id": 184,
@@ -4671,12 +4854,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "ira"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué situación puedes afrontar hoy con más calma?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes conservar tu rectitud y tu paz ante tensiones en el trabajo?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes conservar tu rectitud y tu paz ante tensiones en el trabajo?"
   },
   {
     "id": 185,
@@ -4698,12 +4882,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "transformación"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué dolor puedes transformar poco a poco en experiencia y madurez espiritual?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué dolor puedes transformar poco a poco en experiencia y madurez espiritual?"
   },
   {
     "id": 186,
@@ -4726,12 +4911,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "felicidad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cómo puedes cuidar hoy uno de tus vínculos cercanos?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué tiempo de presencia, diálogo o ejemplo puedes ofrecer hoy a tu familia?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué tiempo de presencia, diálogo o ejemplo puedes ofrecer hoy a tu familia?"
   },
   {
     "id": 187,
@@ -4754,12 +4940,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "deber"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué miedo o culpa puedes entregar hoy a la confianza de sentirte amado por Dios?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué miedo o culpa puedes entregar hoy a la confianza de sentirte amado por Dios?"
   },
   {
     "id": 188,
@@ -4782,12 +4969,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "calma"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué palabra tuya puede levantar, calmar o animar hoy a otra persona?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué palabra tuya puede levantar, calmar o animar hoy a otra persona?"
   },
   {
     "id": 189,
@@ -4804,12 +4992,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "progreso"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué aspecto de ti merece hoy una observación sincera y compasiva?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué aprendizaje de hoy deseas llevar contigo más allá de las circunstancias pasajeras?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué aprendizaje de hoy deseas llevar contigo más allá de las circunstancias pasajeras?"
   },
   {
     "id": 190,
@@ -4830,12 +5019,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "cuerpo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué problema puedes abordar hoy paso a paso sin trasladarlo innecesariamente a los demás?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué problema puedes abordar hoy paso a paso sin trasladarlo innecesariamente a los demás?"
   },
   {
     "id": 191,
@@ -4857,12 +5047,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "existencia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué propósito espiritual da hoy un sentido más profundo a tu existencia?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué propósito espiritual da hoy un sentido más profundo a tu existencia?"
   },
   {
     "id": 192,
@@ -4876,12 +5067,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "sabio"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué enseñanza de este mensaje puedes aplicar de inmediato?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué decisión honesta puedes sostener aunque la injusticia parezca más rentable?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué decisión honesta puedes sostener aunque la injusticia parezca más rentable?"
   },
   {
     "id": 193,
@@ -4904,12 +5096,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "resent"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿A qué obra anónima del bien puedes unirte hoy sin dejarte dominar por las malas noticias?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿A qué obra anónima del bien puedes unirte hoy sin dejarte dominar por las malas noticias?"
   },
   {
     "id": 194,
@@ -4928,12 +5121,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "experiencia"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cómo puedes cuidar hoy uno de tus vínculos cercanos?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué ejemplo de vida sana puedes compartir hoy sin imponerlo a nadie?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué ejemplo de vida sana puedes compartir hoy sin imponerlo a nadie?"
   },
   {
     "id": 195,
@@ -4953,12 +5147,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "ira"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué palabra o ejemplo puedes ofrecer hoy para contribuir al futuro de un niño?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué palabra o ejemplo puedes ofrecer hoy para contribuir al futuro de un niño?"
   },
   {
     "id": 196,
@@ -4979,12 +5174,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "trabajo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿En qué momento necesitas orar hoy para continuar el bien o apartarte del error?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿En qué momento necesitas orar hoy para continuar el bien o apartarte del error?"
   },
   {
     "id": 197,
@@ -5005,12 +5201,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "cuerpo"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué pensamiento necesitas reemplazar por uno más saludable?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué pausa restauradora puede ayudar hoy a tu mente a recuperar equilibrio y claridad?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué pausa restauradora puede ayudar hoy a tu mente a recuperar equilibrio y claridad?"
   },
   {
     "id": 198,
@@ -5030,12 +5227,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "actividad"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué intención deseas confiar hoy a Dios en la oración?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes vivir hoy tu trabajo como una pequeña pero valiosa colaboración con Dios?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes vivir hoy tu trabajo como una pequeña pero valiosa colaboración con Dios?"
   },
   {
     "id": 199,
@@ -5057,12 +5255,13 @@ window.MENSAJES_VIDA_FELIZ = [
       "enseña"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Cómo puedes convertir una tarea cotidiana en servicio?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Qué intento puedes renovar hoy con paciencia después de haber aprendido del fracaso?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Qué intento puedes renovar hoy con paciencia después de haber aprendido del fracaso?"
   },
   {
     "id": 200,
@@ -5085,11 +5284,12 @@ window.MENSAJES_VIDA_FELIZ = [
       "mente"
     ],
     "estadoValidacion": "Pendiente",
-    "observacionEditorial": "Texto extraído del PDF. Pendiente de cotejo humano con la obra fuente antes de publicación definitiva.",
-    "preguntaReflexion": "¿Qué gesto concreto de fraternidad puedes ofrecer hoy?",
+    "observacionEditorial": "Texto del mensaje conservado. Reflexión complementaria pendiente de validación humana.",
+    "preguntaReflexion": "¿Cómo puedes agradecer hoy a Dios mediante una acción buena y una vida coherente?",
     "fuente": {
       "obra": "Vida Feliz",
       "autoriaIndicada": "Joanna de Ângelis / Divaldo Pereira Franco"
-    }
+    },
+    "reflexion": "¿Cómo puedes agradecer hoy a Dios mediante una acción buena y una vida coherente?"
   }
 ];
