@@ -1,0 +1,11 @@
+{
+  "name": "vida-feliz-pwa-v4-1-final",
+  "private": true,
+  "version": "4.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node validate-app.mjs && node --test tests/*.test.mjs",
+    "validate:production": "node validate-production.mjs"
+  }
+}

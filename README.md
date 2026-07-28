@@ -1,23 +1,31 @@
-# Vida Feliz — Un mensaje para cada día
+# Vida Feliz PWA v4.1 Final
 
-Versión 3.0.0 desarrollada con HTML5, CSS3 y JavaScript puro. No requiere React, Vite, Node.js, npm ni compilación.
+Aplicación web progresiva estática con dos colecciones:
 
-## Abrir localmente
+1. **Vida Feliz:** 200 mensajes con reflexiones, atribución, voz, favoritos y lectura serena.
+2. **Instante espírita:** 263 imágenes, galería progresiva, favoritos, compartido JPEG temporal y selección destacada cada tres días.
 
-1. Conserva juntos todos los archivos y carpetas.
-2. Abre `index.html` con Chrome, Edge, Firefox o Safari.
-3. Para instalación PWA y modo sin conexión, publica la carpeta mediante HTTPS, por ejemplo en GitHub Pages.
+## Configuración oficial
 
-## Mensaje diario
+- Fecha base: `2026-07-28`
+- Intervalo: 3 días civiles
+- Zona horaria: `America/Bogota`
+- Catálogo: `instantes-v1`
 
-La aplicación crea un orden determinístico distinto para cada ciclo de 200 días. Cada mensaje aparece una sola vez dentro del ciclo y todos los lectores reciben el mismo mensaje en una misma fecha.
+## Clasificación temática
 
-## Actualizar GitHub Pages
+La matriz temática contiene 263 registros: 109 aprobados, 107 propuestos, 44 pendientes y 3 observados. Solo los aprobados alimentan filtros y búsquedas públicas.
 
-1. Abre el repositorio `andreeuss/vida-feliz`.
-2. Selecciona **Add file > Upload files**.
-3. Arrastra el contenido completo de esta carpeta.
-4. Confirma el reemplazo de los archivos existentes.
-5. Usa el mensaje de commit: `Actualización Vida Feliz versión 3.0`.
+## Validación local
 
-La dirección pública permanece igual: `https://andreeuss.github.io/vida-feliz/`.
+```bash
+npm run validate
+npm run validate:production
+py -m http.server 8080
+```
+
+Abre `http://localhost:8080`. Node se utiliza únicamente para pruebas; la PWA funciona como sitio estático.
+
+## Publicación
+
+Consulta `INSTRUCCIONES_PUBLICACION_GITHUB_FINAL.md`. El contenido de esta carpeta debe reemplazar la versión anterior en la raíz del repositorio `andreeuss/vida-feliz`.

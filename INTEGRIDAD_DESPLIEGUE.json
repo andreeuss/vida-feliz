@@ -1,0 +1,76 @@
+{
+  "version": "4.1.0-final",
+  "auditedBase": {
+    "file": "4861f24d-5f54-45e1-ae24-56e6140476a0.zip"
+  },
+  "counts": {
+    "mensajes": 200,
+    "instantes": 263,
+    "fullWebp": 263,
+    "thumbWebp": 263,
+    "themes": 263,
+    "approvedThemes": 109
+  },
+  "dimensions": {
+    "full": [
+      [
+        1080,
+        1080
+      ]
+    ],
+    "thumb": [
+      [
+        360,
+        360
+      ]
+    ]
+  },
+  "sourceNumberHoles": [
+    251,
+    253,
+    254,
+    255
+  ],
+  "criticalFiles": {
+    "index.html": {
+      "sha256": "8ad2a82212a07c7e27527016175671cd788d1f2ab7bd2549982ad227d548314c",
+      "bytes": 3781
+    },
+    "app.js": {
+      "sha256": "50722e6079bb06aa198341090709f2d2e199dedd6fee72a4009639388bcbc0c5",
+      "bytes": 89396
+    },
+    "styles.css": {
+      "sha256": "b209572e8893460da4b252e2f2a8273d7c1b342f2130e3486ada7bd1f0c16686",
+      "bytes": 28767
+    },
+    "service-worker.js": {
+      "sha256": "c01d26fa92e65f09504ce18606a14580394157ead4f9b168dac0feb4e5634c6f",
+      "bytes": 6755
+    },
+    "manifest.webmanifest": {
+      "sha256": "a8ff5da202916f3b18c8af21f9b64f075da4d49d76a67bee7128d17bdf7e8f96",
+      "bytes": 1606
+    },
+    "data/mensajes.js": {
+      "sha256": "45ff26a1db053030d32887cb4a3bdd78a0f1ba3c31e7568da333124c2c94778a",
+      "bytes": 388304
+    },
+    "data/instante-config.js": {
+      "sha256": "332ad4b40203866925f609d0100aa49234ebe07a82983dee3d6396676a41b835",
+      "bytes": 380
+    },
+    "data/instante-catalog-manifest.js": {
+      "sha256": "808a121689e26069f85ac3fca0e2583b274acc32a278b667a1571e9438e33e9f",
+      "bytes": 3665
+    },
+    "data/instante-index.js": {
+      "sha256": "5c0c048b9457883475d649671052ff23f772ac2f444667799661b477ee5bfb32",
+      "bytes": 143000
+    },
+    "data/instante-themes.js": {
+      "sha256": "1c3b858a77bb231ea12b95b210bb595b3931a2428d8f5e37748491ecb434978f",
+      "bytes": 65114
+    }
+  }
+}

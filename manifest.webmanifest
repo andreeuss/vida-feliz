@@ -1,11 +1,11 @@
 {
   "id": "./",
-  "name": "Vida Feliz — Un mensaje para cada día",
+  "name": "Vida Feliz — Vida Feliz + Instante espírita",
   "short_name": "Vida Feliz",
-  "description": "Cada día, un mensaje inesperado de Vida Feliz y una reflexión propia para acompañar tu camino interior.",
+  "description": "Mensajes diarios de Vida Feliz e imágenes de Instante espírita destacadas cada tres días.",
   "lang": "es",
   "dir": "ltr",
-  "start_url": "./index.html#hoy",
+  "start_url": "./#hoy",
   "scope": "./",
   "display": "standalone",
   "display_override": [
@@ -60,9 +60,9 @@
       ]
     },
     {
-      "name": "Explorar por temas",
-      "short_name": "Temas",
-      "url": "./index.html#temas",
+      "name": "Explorar Vida Feliz e Instante espírita",
+      "short_name": "Explorar",
+      "url": "./#explorar",
       "icons": [
         {
           "src": "./icons/icon-192.png",

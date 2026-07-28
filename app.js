@@ -3,10 +3,11 @@
 
   const CONFIG = Object.freeze({
     fechaBase: "2026-07-16",
-    version: "3.0.0",
+    version: "4.1.0 Final",
     totalMensajes: 200,
     semillaBase: "vida-feliz-mensaje-diario",
     pageSize: 18,
+    instantPageSize: 24,
     storagePrefix: "vida-feliz:"
   });
 
@@ -37,22 +38,49 @@
   const RATE_OPTIONS = Object.freeze({ slow: { label: "Pausada", value: 0.82 }, normal: { label: "Normal", value: 0.94 }, fast: { label: "Ligeramente rápida", value: 1.08 } });
 
   const messages = Array.isArray(window.MENSAJES_VIDA_FELIZ) ? window.MENSAJES_VIDA_FELIZ : [];
+  const instants = Array.isArray(window.INSTANTES_ESPIRITAS) ? window.INSTANTES_ESPIRITAS : [];
+  const instantThemes = Array.isArray(window.INSTANTE_THEMES) ? window.INSTANTE_THEMES : [];
+  const instantConfig = window.INSTANTE_CONFIG || {
+    contentReleaseId: "instantes-v1",
+    catalogVersion: "1.0.0",
+    baseDate: "2026-07-28",
+        intervalDays: 3,
+    timeZone: "America/Bogota",
+    namespace: "interval:instantes",
+    featuredCycleIds: []
+  };
   const app = document.getElementById("app");
   const toast = document.getElementById("toast");
   const updateBanner = document.getElementById("update-banner");
   const sereneExit = document.getElementById("serene-exit");
+  const featuredCycleIds = Object.freeze(
+    (Array.isArray(instantConfig.featuredCycleIds) ? instantConfig.featuredCycleIds : [])
+      .map(String)
+      .filter(function (id, index, values) {
+        return /^IE-\d{4}$/.test(id) && values.indexOf(id) === index && instants.some(function (item) { return item.id === id; });
+      })
+  );
+  const instantCycleCache = new Map();
 
   const state = {
     explore: { query: "", sort: "asc", page: 1 },
+    instantExplore: { query: "", theme: "all" },
+    instantPage: 1,
+    favoriteFilter: "all",
+    updateReloading: false,
     speakingMessageId: null,
     speakingPreview: false,
+    speechPaused: false,
     currentUtterance: null,
     voices: [],
     installingWorker: null,
+    sharingInstantId: null,
     toastTimer: null,
     midnightTimer: null,
     searchTimer: null,
-    serene: false
+    serene: false,
+    scrollPositions: new Map(),
+    currentRouteKey: location.hash || "#hoy"
   };
 
   const STORAGE = Object.freeze({
@@ -61,7 +89,12 @@
     appearance: CONFIG.storagePrefix + "appearance-v2",
     font: CONFIG.storagePrefix + "font-v2",
     voice: CONFIG.storagePrefix + "voice-v2",
-    rate: CONFIG.storagePrefix + "rate-v2"
+    rate: CONFIG.storagePrefix + "rate-v2",
+    favoritesV4: CONFIG.storagePrefix + "favorites-v4",
+    instantSeen: CONFIG.storagePrefix + "instant-seen-v1",
+    catalogNotice: CONFIG.storagePrefix + "instant-anchor-notice-v1",
+    migrationMarker: CONFIG.storagePrefix + "migration-v4.1-complete",
+    migrationBackup: CONFIG.storagePrefix + "migration-backup-v4.1"
   });
 
   function icon(name, filled) {
@@ -93,7 +126,9 @@
       close: `<svg ${attrs}><path d="m6 6 12 12M18 6 6 18"></path></svg>`,
       eye: `<svg ${attrs}><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg>`,
       palette: `<svg ${attrs}><path d="M12 3a9 9 0 0 0 0 18h1.2a2 2 0 0 0 1.7-3 2 2 0 0 1 1.7-3H18a3 3 0 0 0 3-3 9 9 0 0 0-9-9Z"></path><circle cx="7.5" cy="10" r=".8" fill="currentColor"></circle><circle cx="10" cy="6.8" r=".8" fill="currentColor"></circle><circle cx="14" cy="6.8" r=".8" fill="currentColor"></circle><circle cx="16.5" cy="10" r=".8" fill="currentColor"></circle></svg>`,
-      play: `<svg ${attrs}><path d="m9 7 8 5-8 5Z"></path></svg>`
+      play: `<svg ${attrs}><path d="m9 7 8 5-8 5Z"></path></svg>`,
+      pause: `<svg ${attrs}><path d="M8 6v12M16 6v12"></path></svg>`,
+      image: `<svg ${attrs}><rect x="3" y="4" width="18" height="16" rx="2"></rect><circle cx="9" cy="10" r="2"></circle><path d="m21 15-5-5L5 21"></path></svg>`
     };
     return icons[name] || icons.info;
   }
@@ -147,9 +182,141 @@
     try { localStorage.setItem(key, JSON.stringify(Array.from(new Set(values)))); } catch (_) { /* almacenamiento no disponible */ }
   }
 
-  function favorites() { return getStoredArray(STORAGE.favorites); }
+  function validFavoriteRecord(record) {
+    if (!record || !["vida-feliz", "instante-espirita"].includes(record.type)) return false;
+    if (record.type === "vida-feliz") {
+      return Number.isInteger(Number(record.id)) && Boolean(messageById(Number(record.id)));
+    }
+    return /^IE-\d{4}$/.test(String(record.id)) && Boolean(instantById(String(record.id)));
+  }
+
+  function sanitizeFavoriteRecords(records) {
+    const clean = [];
+    const seen = new Set();
+    (Array.isArray(records) ? records : []).forEach(function (record) {
+      if (!validFavoriteRecord(record)) return;
+      const normalizedId = record.type === "vida-feliz" ? Number(record.id) : String(record.id);
+      const key = record.type + ":" + normalizedId;
+      if (seen.has(key)) return;
+      seen.add(key);
+      clean.push({
+        type: record.type,
+        id: normalizedId,
+        savedAt: Number.isFinite(Date.parse(record.savedAt)) ? record.savedAt : new Date().toISOString()
+      });
+    });
+    return clean;
+  }
+
+  function persistFavoriteRecords(records) {
+    const clean = sanitizeFavoriteRecords(records);
+    const serialized = JSON.stringify(clean);
+    localStorage.setItem(STORAGE.favoritesV4, serialized);
+    if (localStorage.getItem(STORAGE.favoritesV4) !== serialized) throw new Error("No fue posible verificar los favoritos.");
+    setStoredArray(STORAGE.favorites, clean.filter(function (item) { return item.type === "vida-feliz"; }).map(function (item) { return Number(item.id); }));
+    return clean;
+  }
+
+  function migrationSnapshot() {
+    const keys = [
+      STORAGE.favorites,
+      STORAGE.favoritesV4,
+      STORAGE.read,
+      CONFIG.storagePrefix + "theme",
+      STORAGE.appearance,
+      CONFIG.storagePrefix + "font",
+      STORAGE.font,
+      STORAGE.voice,
+      STORAGE.rate
+    ];
+    const values = {};
+    keys.forEach(function (key) { values[key] = localStorage.getItem(key); });
+    return { version: "4.1", createdAt: new Date().toISOString(), values: values };
+  }
+
+  function migrateStorage() {
+    try {
+      if (localStorage.getItem(STORAGE.migrationMarker) === "1") return true;
+      if (!localStorage.getItem(STORAGE.migrationBackup)) {
+        localStorage.setItem(STORAGE.migrationBackup, JSON.stringify(migrationSnapshot()));
+      }
+
+      let current = [];
+      try {
+        const parsed = JSON.parse(localStorage.getItem(STORAGE.favoritesV4) || "[]");
+        if (Array.isArray(parsed)) current = parsed;
+      } catch (_) { /* se recupera desde favoritos heredados */ }
+
+      const migrated = getStoredArray(STORAGE.favorites).map(function (id) {
+        return { type: "vida-feliz", id: Number(id), savedAt: new Date().toISOString() };
+      });
+      persistFavoriteRecords(current.concat(migrated));
+
+      const oldTheme = localStorage.getItem(CONFIG.storagePrefix + "theme");
+      if (!localStorage.getItem(STORAGE.appearance) && oldTheme) {
+        localStorage.setItem(STORAGE.appearance, oldTheme === "dark" ? "noche" : "luz");
+      }
+      const oldFont = localStorage.getItem(CONFIG.storagePrefix + "font");
+      if (!localStorage.getItem(STORAGE.font) && oldFont) {
+        localStorage.setItem(STORAGE.font, oldFont === "normal" ? "comfortable" : oldFont);
+      }
+      localStorage.setItem(STORAGE.migrationMarker, "1");
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function recoverFavoriteRecords() {
+    try {
+      const backup = JSON.parse(localStorage.getItem(STORAGE.migrationBackup) || "null");
+      if (!backup || !backup.values) return [];
+      const v4Raw = backup.values[STORAGE.favoritesV4];
+      if (v4Raw) {
+        const v4Records = JSON.parse(v4Raw);
+        if (Array.isArray(v4Records)) return sanitizeFavoriteRecords(v4Records);
+      }
+      const legacyRaw = backup.values[STORAGE.favorites];
+      const legacy = JSON.parse(legacyRaw || "[]");
+      return sanitizeFavoriteRecords((Array.isArray(legacy) ? legacy : []).map(function (id) {
+        return { type: "vida-feliz", id: Number(id), savedAt: backup.createdAt };
+      }));
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function favoriteRecords() {
+    migrateStorage();
+    try {
+      const existing = JSON.parse(localStorage.getItem(STORAGE.favoritesV4) || "null");
+      if (Array.isArray(existing)) return sanitizeFavoriteRecords(existing);
+    } catch (_) { /* recuperar desde el respaldo */ }
+    const recovered = recoverFavoriteRecords();
+    try { persistFavoriteRecords(recovered); } catch (_) { /* lectura disponible aun sin escritura */ }
+    return recovered;
+  }
+
+  function setFavoriteRecords(records) {
+    try {
+      persistFavoriteRecords(records);
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function favorites() {
+    return favoriteRecords().filter(function (item) { return item.type === "vida-feliz"; }).map(function (item) { return Number(item.id); });
+  }
+
+  function instantFavorites() {
+    return favoriteRecords().filter(function (item) { return item.type === "instante-espirita"; }).map(function (item) { return String(item.id); });
+  }
+
   function readMessages() { return getStoredArray(STORAGE.read); }
   function isFavorite(id) { return favorites().includes(Number(id)); }
+  function isInstantFavorite(id) { return instantFavorites().includes(String(id)); }
 
   function markRead(id) {
     const values = readMessages();
@@ -160,17 +327,40 @@
   }
 
   function toggleFavorite(id) {
-    const numericId = Number(id);
-    const values = favorites();
-    const index = values.indexOf(numericId);
+    const keyId = Number(id);
+    const records = favoriteRecords();
+    const index = records.findIndex(function (item) { return item.type === "vida-feliz" && Number(item.id) === keyId; });
+    const removing = index >= 0;
     if (index >= 0) {
-      values.splice(index, 1);
-      showToast("Mensaje retirado de favoritos.");
+      records.splice(index, 1);
     } else {
-      values.push(numericId);
-      showToast("Mensaje guardado en favoritos.");
+      records.push({ type: "vida-feliz", id: keyId, savedAt: new Date().toISOString() });
     }
-    setStoredArray(STORAGE.favorites, values);
+    if (!setFavoriteRecords(records)) {
+      showToast("No fue posible actualizar los favoritos.");
+      return;
+    }
+    showToast(removing ? "Mensaje retirado de favoritos." : "Mensaje guardado en favoritos.");
+    render({ preserveScroll: true });
+  }
+
+  function toggleInstantFavorite(id) {
+    const keyId = String(id);
+    const records = favoriteRecords();
+    const index = records.findIndex(function (item) { return item.type === "instante-espirita" && String(item.id) === keyId; });
+    const removing = index >= 0;
+    if (index >= 0) {
+      records.splice(index, 1);
+    } else {
+      records.push({ type: "instante-espirita", id: keyId, savedAt: new Date().toISOString() });
+    }
+    if (!setFavoriteRecords(records)) {
+      showToast("No fue posible actualizar los favoritos.");
+      return;
+    }
+    showToast(removing ? "Instante retirado de favoritos." : "Instante guardado en favoritos.");
+    if (!removing) cacheInstantForOffline(keyId);
+    syncInstantCachePreferences();
     render({ preserveScroll: true });
   }
 
@@ -238,12 +428,126 @@
 
   function dailyMessage(date) { return messageById(dailyMessageId(date || new Date())); }
 
+
+  function validISODate(value) {
+    const text = String(value || "");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(text)) return false;
+    const parts = text.split("-").map(Number);
+    const parsed = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
+    return parsed.getUTCFullYear() === parts[0] &&
+      parsed.getUTCMonth() === parts[1] - 1 &&
+      parsed.getUTCDate() === parts[2];
+  }
+
+  function activeInstantBaseDate() {
+    if (validISODate(instantConfig.baseDate)) return instantConfig.baseDate;
+    return validISODate(instantConfig.devBaseDate) ? instantConfig.devBaseDate : "2026-07-20";
+  }
+
+  function bogotaCivilDate(date) {
+    const parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: instantConfig.timeZone || "America/Bogota",
+      year: "numeric", month: "2-digit", day: "2-digit"
+    }).formatToParts(date || new Date());
+    const values = {};
+    parts.forEach(function (part) { values[part.type] = part.value; });
+    return values.year + "-" + values.month + "-" + values.day;
+  }
+
+  function civilDayNumber(isoDate) {
+    const parts = String(isoDate).split("-").map(Number);
+    return Math.floor(Date.UTC(parts[0], parts[1] - 1, parts[2]) / 86400000);
+  }
+
+  function shuffledInstantIds(cycleNumber, retry) {
+    const ids = featuredCycleIds.slice();
+    const seedText = (instantConfig.namespace || "featured:instantes:v1") + ":" + cycleNumber + ":" + (retry || 0);
+    const random = seededRandom(hashSeed(seedText));
+    for (let index = ids.length - 1; index > 0; index -= 1) {
+      const swapIndex = Math.floor(random() * (index + 1));
+      const current = ids[index];
+      ids[index] = ids[swapIndex];
+      ids[swapIndex] = current;
+    }
+    return ids;
+  }
+
+  function instantCycleOrder(cycleNumber) {
+    if (instantCycleCache.has(cycleNumber)) return instantCycleCache.get(cycleNumber).slice();
+    const adjacent = cycleNumber > 0 ? instantCycleOrder(cycleNumber - 1) : (cycleNumber < 0 ? instantCycleOrder(cycleNumber + 1) : null);
+    for (let retry = 0; retry < 5; retry += 1) {
+      const candidate = shuffledInstantIds(cycleNumber, retry);
+      const boundarySafe = !adjacent || (cycleNumber > 0
+        ? candidate[0] !== adjacent[adjacent.length - 1]
+        : candidate[candidate.length - 1] !== adjacent[0]);
+      const orderSafe = !adjacent || candidate.join("|") !== adjacent.join("|");
+      if (boundarySafe && orderSafe) {
+        instantCycleCache.set(cycleNumber, candidate.slice());
+        return candidate;
+      }
+    }
+    const order = shuffledInstantIds(cycleNumber, 5);
+    if (adjacent && order.length > 1) {
+      if (cycleNumber > 0 && order[0] === adjacent[adjacent.length - 1]) order.push(order.shift());
+      if (cycleNumber < 0 && order[order.length - 1] === adjacent[0]) order.unshift(order.pop());
+    }
+    instantCycleCache.set(cycleNumber, order.slice());
+    return order;
+  }
+
+  function featuredInstantIdForDate(date) {
+    if (!featuredCycleIds.length) return null;
+    const today = bogotaCivilDate(date || new Date());
+    const intervalDays = Number(instantConfig.intervalDays);
+    const elapsed = civilDayNumber(today) - civilDayNumber(activeInstantBaseDate());
+    const period = Math.floor(elapsed / intervalDays);
+    const cycleLength = featuredCycleIds.length;
+    const cycleNumber = Math.floor(period / cycleLength);
+    const position = ((period % cycleLength) + cycleLength) % cycleLength;
+    return instantCycleOrder(cycleNumber)[position];
+  }
+
+  function instantById(id) {
+    return instants.find(function (item) { return item.id === String(id); });
+  }
+
+  function featuredInstant(date) {
+    return instantById(featuredInstantIdForDate(date || new Date()));
+  }
+
+  function instantAlt(item) {
+    return item && item.metadataComplete && item.altText ? item.altText : "Imagen de Instante espírita número " + (item ? item.sourceFileNumber : "");
+  }
+
+  function approvedInstantThemes(id) {
+    const record = instantThemes.find(function (item) { return item && item.id === String(id); });
+    if (!record || record.status !== "Aprobado") return [];
+    return Array.from(new Set([record.primaryTheme].concat(record.secondaryThemes || []).filter(Boolean))).slice(0, 3);
+  }
+
+  function publicInstant(item) {
+    if (!item) return null;
+    const verifiedMetadata = item.metadataComplete === true;
+    return {
+      id: item.id,
+      sourceFileNumber: item.sourceFileNumber,
+      thumbnail: item.thumbnail,
+      full: item.full,
+      author: verifiedMetadata ? item.author || null : null,
+      work: verifiedMetadata ? item.work || null : null,
+      text: verifiedMetadata ? item.text || null : null,
+      themes: approvedInstantThemes(item.id),
+      altText: instantAlt(item)
+    };
+  }
+
   function scheduleMidnightRefresh() {
     clearTimeout(state.midnightTimer);
     const now = new Date();
-    const next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 2);
+    const civil = bogotaCivilDate(now).split("-").map(Number);
+    const next = new Date(Date.UTC(civil[0], civil[1] - 1, civil[2] + 1, 5, 0, 2));
     state.midnightTimer = setTimeout(function () {
-      render();
+      render({ preserveScroll: true });
       scheduleMidnightRefresh();
     }, Math.max(1000, next.getTime() - now.getTime()));
   }
@@ -258,7 +562,7 @@
   function scheduleGreetingRefresh() {
     window.setInterval(function () {
       const eyebrow = document.querySelector(".hero .eyebrow");
-      if (eyebrow && parseRoute().name === "home") eyebrow.textContent = getGreeting();
+      if (eyebrow && parseRoute().name === "hoy") eyebrow.textContent = getGreeting();
     }, 60000);
   }
 
@@ -275,6 +579,16 @@
 
   function messageById(id) {
     return messages.find(function (message) { return Number(message.numeroOriginal) === Number(id); });
+  }
+
+  function topicSlug(value) {
+    return normalizeText(value).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  }
+
+  function topicFromSlug(slug) {
+    if (slug === "todos") return "__all__";
+    const topic = TOPICS.find(function (item) { return topicSlug(item.name) === slug; });
+    return topic ? topic.name : null;
   }
 
   function linkedTopics(message) {
@@ -310,7 +624,7 @@
       <article class="message-reader" aria-labelledby="message-title-${message.numeroOriginal}">
         <header class="message-meta">
           <h2 id="message-title-${message.numeroOriginal}" class="message-number">Mensaje N.º ${message.numeroOriginal}</h2>
-          <a class="theme-pill" href="#tema=${encodeURIComponent(message.temaPrincipal)}">${escapeHtml(message.temaPrincipal)}</a>
+          <a class="theme-pill" href="#vida-feliz/tema/${topicSlug(message.temaPrincipal)}">${escapeHtml(message.temaPrincipal)}</a>
         </header>
         <div class="message-text">${paragraphs(message.textoRevisado || message.textoOriginal)}</div>
         ${secondaryTopics.length ? `<div class="secondary-themes" aria-label="Temas relacionados">${secondaryTopics.map(function (topic) { return `<span>${escapeHtml(topic)}</span>`; }).join("")}</div>` : ""}
@@ -326,9 +640,9 @@
       </article>
       ${opts.navigation ? `
         <nav class="day-navigation" aria-label="Navegación entre mensajes">
-          <a href="#mensaje=${previous}">${icon("arrowLeft")}<span>Mensaje ${previous}</span></a>
+          <a href="#vida-feliz/mensaje/${previous}">${icon("arrowLeft")}<span>Mensaje ${previous}</span></a>
           <a class="today-link" href="#hoy">Volver a hoy</a>
-          <a class="next" href="#mensaje=${next}"><span>Mensaje ${next}</span>${icon("arrowRight")}</a>
+          <a class="next" href="#vida-feliz/mensaje/${next}"><span>Mensaje ${next}</span>${icon("arrowRight")}</a>
         </nav>` : ""}`;
   }
 
@@ -344,7 +658,7 @@
         <p class="card-excerpt">${escapeHtml(excerpt)}</p>
         <footer class="card-footer">
           <span class="card-theme">${escapeHtml(message.temaPrincipal)}</span>
-          <a class="open-link" href="#mensaje=${message.numeroOriginal}">Leer completo →</a>
+          <a class="open-link" href="#vida-feliz/mensaje/${message.numeroOriginal}">Leer completo →</a>
         </footer>
         ${favoriteView ? `<div class="favorite-actions">
           <button class="action-button" type="button" data-action="share" data-id="${message.numeroOriginal}">${icon("share")}<span>Compartir</span></button>
@@ -424,8 +738,348 @@
     form.addEventListener("submit", function (event) { event.preventDefault(); });
   }
 
+  function syncInstantCachePreferences() {
+    if (!("serviceWorker" in navigator)) return;
+    const payloads = [
+      { type: "FAVORITE_INSTANTS", ids: instantFavorites() },
+      { type: "FEATURED_INSTANT", id: featuredInstantIdForDate() }
+    ];
+    const send = function (worker) {
+      if (!worker) return;
+      payloads.forEach(function (payload) { worker.postMessage(payload); });
+    };
+    if (navigator.serviceWorker.controller) send(navigator.serviceWorker.controller);
+    if (navigator.serviceWorker.ready) navigator.serviceWorker.ready.then(function (registration) { send(registration.active); }).catch(function () {});
+  }
+
+  function cacheInstantForOffline(id) {
+    if (!("serviceWorker" in navigator) || !/^IE-\d{4}$/.test(String(id))) return;
+    const payload = { type: "CACHE_INSTANT", id: String(id) };
+    if (navigator.serviceWorker.controller) {
+      navigator.serviceWorker.controller.postMessage(payload);
+      return;
+    }
+    navigator.serviceWorker.ready.then(function (registration) {
+      if (registration.active) registration.active.postMessage(payload);
+    }).catch(function () {});
+  }
+
+  function instantActions(item) {
+    const favorite = isInstantFavorite(item.id);
+    const sharing = state.sharingInstantId === item.id;
+    return `
+      <div class="message-actions" aria-label="Acciones de Instante espírita">
+        <button class="action-button ${favorite ? "active" : ""}" type="button" data-action="instant-favorite" data-id="${item.id}" aria-pressed="${favorite}">
+          ${icon("heart", favorite)}<span>${favorite ? "Guardado" : "Guardar"}</span>
+        </button>
+        <button class="action-button" type="button" data-action="instant-share" data-id="${item.id}" ${sharing ? 'disabled aria-busy="true"' : ""}>
+          ${icon("share")}<span>${sharing ? "Preparando…" : "Compartir"}</span>
+        </button>
+      </div>`;
+  }
+
+  function instantMetadata(item) {
+    const lines = [];
+    if (item.author) lines.push(`<span><strong>Autor o Espíritu:</strong> ${escapeHtml(item.author)}</span>`);
+    if (item.work) lines.push(`<span><strong>Obra:</strong> ${escapeHtml(item.work)}</span>`);
+    return lines.length ? `<p class="instant-meta">${lines.join("")}</p>` : "";
+  }
+
+  function featuredInstantCard(item) {
+    if (!item) return "";
+    const instant = publicInstant(item);
+    return `
+      <section class="featured-instant" aria-labelledby="featured-instant-title">
+        <div class="section-row instant-heading">
+          <div>
+            <p class="eyebrow">Una imagen para tres días</p>
+            <h2 id="featured-instant-title" class="section-title">Instante espírita</h2>
+            <p>Una pausa visual compartida por toda la comunidad que cambia cada tres días.</p>
+          </div>
+          <a class="text-button" href="#instantes">Ver galería</a>
+        </div>
+        <a class="featured-instant-image" href="#instantes/${instant.id}" aria-label="Ampliar ${escapeHtml(instant.altText)}">
+          <img src="./${escapeHtml(instant.full)}" alt="${escapeHtml(instant.altText)}" loading="lazy" decoding="async" width="1080" height="1080">
+        </a>
+        ${instantMetadata(instant)}
+        ${instantActions(instant)}
+      </section>`;
+  }
+
+  function instantCard(item) {
+    const instant = publicInstant(item);
+    const favorite = isInstantFavorite(instant.id);
+    return `
+      <article class="instant-card">
+        <a href="#instantes/${instant.id}" class="instant-thumb-link" aria-label="Abrir ${escapeHtml(instant.altText)}">
+          <img src="./${escapeHtml(instant.thumbnail)}" alt="${escapeHtml(instant.altText)}" loading="lazy" decoding="async" width="360" height="360">
+        </a>
+        <div class="instant-card-footer">
+          <span>Instante ${escapeHtml(String(instant.sourceFileNumber))}</span>
+          <button class="favorite-mini ${favorite ? "active" : ""}" type="button" data-action="instant-favorite" data-id="${instant.id}" aria-label="${favorite ? "Quitar" : "Guardar"} ${escapeHtml(instant.altText)}" aria-pressed="${favorite}">${icon("heart", favorite)}</button>
+        </div>
+      </article>`;
+  }
+
+  function publicInstantThemeNames() {
+    return Array.from(new Set(instants.flatMap(function (item) {
+      return approvedInstantThemes(item.id);
+    }))).sort(function (a, b) { return a.localeCompare(b, "es"); });
+  }
+
+  function filteredInstants() {
+    const query = normalizeText(state.instantExplore.query);
+    return instants.filter(function (item) {
+      const instant = publicInstant(item);
+      if (state.instantExplore.theme === "favorites" && !isInstantFavorite(instant.id)) return false;
+      if (state.instantExplore.theme !== "all" && state.instantExplore.theme !== "favorites" && !instant.themes.includes(state.instantExplore.theme)) return false;
+      if (!query) return true;
+      const haystack = normalizeText([
+        instant.id,
+        instant.sourceFileNumber,
+        instant.author,
+        instant.work,
+        instant.text,
+        ...instant.themes
+      ].filter(Boolean).join(" "));
+      return haystack.includes(query);
+    });
+  }
+
+  function instantGalleryForm(themeNames) {
+    return `
+      <form id="instant-explore-form" class="explore-panel instant-filter-panel" role="search">
+        <div class="explore-form">
+          <div class="field">
+            <label for="instant-query">Buscar en Instante espírita</label>
+            <div class="input-wrap">${icon("search")}<input id="instant-query" name="instant-query" type="search" value="${escapeHtml(state.instantExplore.query)}" placeholder="Ejemplo: IE-0042 o 42" autocomplete="off"></div>
+          </div>
+          ${themeNames.length ? `<div class="field">
+            <label for="instant-theme">Tema validado</label>
+            <select id="instant-theme" name="instant-theme">
+              <option value="all">Todos</option>
+              <option value="favorites" ${state.instantExplore.theme === "favorites" ? "selected" : ""}>Favoritos</option>
+              ${themeNames.map(function (theme) { return `<option value="${escapeHtml(theme)}" ${state.instantExplore.theme === theme ? "selected" : ""}>${escapeHtml(theme)}</option>`; }).join("")}
+            </select>
+          </div>` : ""}
+          <button class="secondary-button" type="button" data-action="clear-instant-search">Limpiar</button>
+        </div>
+        <p class="explore-help">${themeNames.length ? "Solo se ofrecen filtros respaldados por una clasificación aprobada." : "La colección completa permanece disponible. No hay filtros temáticos validados en la matriz suministrada."}</p>
+      </form>`;
+  }
+
+  function bindInstantGalleryForm() {
+    const form = document.getElementById("instant-explore-form");
+    if (!form) return;
+    form.addEventListener("input", function (event) {
+      if (event.target.name !== "instant-query") return;
+      clearTimeout(state.searchTimer);
+      const value = event.target.value;
+      state.searchTimer = setTimeout(function () {
+        state.instantExplore.query = value;
+        state.instantPage = 1;
+        renderInstantGallery(true);
+      }, 170);
+    });
+    form.addEventListener("change", function (event) {
+      if (event.target.name !== "instant-theme") return;
+      state.instantExplore.theme = event.target.value;
+      state.instantPage = 1;
+      renderInstantGallery(false);
+    });
+    form.addEventListener("submit", function (event) { event.preventDefault(); });
+  }
+
+  function renderInstantGallery(preserveFocus) {
+    document.title = "Instante espírita · Vida Feliz";
+    const themeNames = publicInstantThemeNames();
+    if (!["all", "favorites"].includes(state.instantExplore.theme) && !themeNames.includes(state.instantExplore.theme)) state.instantExplore.theme = "all";
+    const results = filteredInstants();
+    const visible = results.slice(0, state.instantPage * CONFIG.instantPageSize);
+    app.innerHTML = `
+      <section class="page">
+        <header class="page-header">
+          <p class="eyebrow">Colección visual</p>
+          <h1>Instante espírita</h1>
+          <p>Recorre las 263 imágenes autorizadas. La información de autoría se mostrará únicamente cuando haya sido verificada.</p>
+        </header>
+        <div class="section-row" style="margin-top:0">
+          <a class="text-button" href="#explorar">${icon("arrowLeft")}Volver a Explorar</a>
+          <span class="result-count">${results.length} imagen${results.length === 1 ? "" : "es"}</span>
+        </div>
+        ${instantGalleryForm(themeNames)}
+        ${visible.length ? `<div class="instant-grid">${visible.map(instantCard).join("")}</div>` : emptyState("search", "No encontramos imágenes", "Prueba con otro ID, número o filtro.", "Limpiar búsqueda", "clear-instant-search")}
+        ${visible.length < results.length ? `<button class="primary-button load-more" type="button" data-action="load-more-instants">Mostrar más imágenes</button>` : ""}
+      </section>`;
+    bindInstantGalleryForm();
+    if (preserveFocus) requestAnimationFrame(function () {
+      const input = document.getElementById("instant-query");
+      if (input) {
+        input.focus();
+        input.setSelectionRange(input.value.length, input.value.length);
+      }
+    });
+  }
+
+  function renderInstantDetail(id) {
+    const item = instantById(id);
+    if (!item) return renderNotFound();
+    const instant = publicInstant(item);
+    const index = instants.findIndex(function (candidate) { return candidate.id === item.id; });
+    const previous = instants[(index - 1 + instants.length) % instants.length];
+    const next = instants[(index + 1) % instants.length];
+    document.title = "Instante " + instant.sourceFileNumber + " · Vida Feliz";
+    app.innerHTML = `
+      <section class="page narrow">
+        <header class="page-header">
+          <p class="eyebrow">Instante espírita</p>
+          <h1>Una pausa para contemplar</h1>
+          <p>La imagen se presenta sin modificaciones ni atribuciones no verificadas.</p>
+        </header>
+        <article class="instant-detail">
+          <img src="./${escapeHtml(instant.full)}" alt="${escapeHtml(instant.altText)}" decoding="async" width="1080" height="1080">
+          ${instantMetadata(instant)}
+          ${instantActions(instant)}
+        </article>
+        <nav class="day-navigation" aria-label="Navegación entre imágenes">
+          <a href="#instantes/${previous.id}">${icon("arrowLeft")}<span>Anterior</span></a>
+          <a class="today-link" href="#instantes">Galería</a>
+          <a class="next" href="#instantes/${next.id}"><span>Siguiente</span>${icon("arrowRight")}</a>
+        </nav>
+      </section>`;
+  }
+
+  function setInstantShareBusy(id, busy) {
+    document.querySelectorAll('[data-action="instant-share"][data-id="' + String(id) + '"]').forEach(function (button) {
+      button.disabled = busy;
+      if (busy) button.setAttribute("aria-busy", "true"); else button.removeAttribute("aria-busy");
+      const label = button.querySelector("span");
+      if (label) label.textContent = busy ? "Preparando…" : "Compartir";
+    });
+  }
+
+  function imageElementSource(blob) {
+    return new Promise(function (resolve, reject) {
+      const objectUrl = URL.createObjectURL(blob);
+      const image = document.createElement("img");
+      image.decoding = "async";
+      image.onload = function () {
+        resolve({
+          source: image,
+          width: image.naturalWidth,
+          height: image.naturalHeight,
+          cleanup: function () { URL.revokeObjectURL(objectUrl); }
+        });
+      };
+      image.onerror = function () {
+        URL.revokeObjectURL(objectUrl);
+        reject(new Error("No fue posible decodificar la imagen WebP."));
+      };
+      image.src = objectUrl;
+    });
+  }
+
+  async function jpegFileFromWebpBlob(id, blob) {
+    let decoded = null;
+    try {
+      if (typeof window.createImageBitmap === "function") {
+        const bitmap = await window.createImageBitmap(blob);
+        decoded = {
+          source: bitmap,
+          width: bitmap.width,
+          height: bitmap.height,
+          cleanup: function () { if (typeof bitmap.close === "function") bitmap.close(); }
+        };
+      } else {
+        decoded = await imageElementSource(blob);
+      }
+      if (!decoded.width || !decoded.height) throw new Error("La imagen no tiene dimensiones válidas.");
+
+      const canvas = document.createElement("canvas");
+      canvas.width = decoded.width;
+      canvas.height = decoded.height;
+      const context = canvas.getContext("2d", { alpha: false });
+      if (!context) throw new Error("Canvas 2D no está disponible.");
+      context.drawImage(decoded.source, 0, 0, decoded.width, decoded.height);
+      const jpegBlob = await new Promise(function (resolve, reject) {
+        try {
+          canvas.toBlob(function (result) {
+            if (result) resolve(result); else reject(new Error("El navegador no pudo generar el JPEG."));
+          }, "image/jpeg", 0.92);
+        } catch (error) {
+          reject(error);
+        }
+      });
+      return new File([jpegBlob], String(id) + ".jpg", { type: "image/jpeg" });
+    } finally {
+      if (decoded && decoded.cleanup) decoded.cleanup();
+    }
+  }
+
+  async function shareInstant(id) {
+    const item = instantById(id);
+    if (!item || state.sharingInstantId) return;
+    const instant = publicInstant(item);
+    const relativeUrl = "./" + instant.full;
+    const absoluteUrl = new URL(relativeUrl, location.href).href;
+    state.sharingInstantId = instant.id;
+    setInstantShareBusy(instant.id, true);
+    try {
+      if (navigator.share && location.protocol !== "file:") {
+        let webpBlob = null;
+        try {
+          const response = await fetch(relativeUrl);
+          if (!response.ok) throw new Error("No fue posible cargar la imagen completa.");
+          webpBlob = await response.blob();
+        } catch (_) {
+          webpBlob = null;
+        }
+
+        if (webpBlob) {
+          let jpegFile = null;
+          try {
+            jpegFile = await jpegFileFromWebpBlob(instant.id, webpBlob);
+          } catch (_) {
+            jpegFile = null;
+          }
+          if (jpegFile && typeof navigator.canShare === "function" && navigator.canShare({ files: [jpegFile] })) {
+            await navigator.share({ title: "Instante espírita", text: "Instante espírita", files: [jpegFile] });
+            showToast("Imagen JPEG compartida.");
+            return;
+          }
+
+          const webpFile = new File([webpBlob], instant.id + ".webp", { type: webpBlob.type || "image/webp" });
+          if (typeof navigator.canShare === "function" && navigator.canShare({ files: [webpFile] })) {
+            await navigator.share({ title: "Instante espírita", text: "Instante espírita", files: [webpFile] });
+            showToast("Imagen WebP compartida.");
+            return;
+          }
+        }
+
+        await navigator.share({ title: "Instante espírita", text: "Instante espírita", url: absoluteUrl });
+        showToast("Enlace compartido.");
+        return;
+      }
+      if (location.protocol !== "file:") {
+        await copyText(absoluteUrl);
+        showToast("Enlace de la imagen copiado.");
+      } else {
+        window.open(relativeUrl, "_blank", "noopener");
+        showToast("Se abrió la imagen completa para que puedas guardarla o compartirla.");
+      }
+    } catch (error) {
+      if (error && error.name === "AbortError") return;
+      window.open(relativeUrl, "_blank", "noopener");
+      showToast("Se abrió la imagen completa para que puedas guardarla o compartirla.");
+    } finally {
+      state.sharingInstantId = null;
+      setInstantShareBusy(instant.id, false);
+    }
+  }
+
   function renderHome() {
     const message = dailyMessage();
+    const instant = featuredInstant();
     document.title = "Hoy · Vida Feliz";
     app.innerHTML = `
       <section class="page narrow">
@@ -436,46 +1090,52 @@
           <p class="date">${escapeHtml(formatDate(new Date()))}</p>
         </header>
         <div class="daily-message-reveal">${messageReader(message, { navigation: false, serene: true })}</div>
+        ${featuredInstantCard(instant)}
       </section>`;
   }
 
   function renderTopics(preserveFocus) {
-    document.title = "Temas · Vida Feliz";
+    document.title = "Explorar · Vida Feliz";
     const results = state.explore.query ? searchMessages(messages) : [];
     const visible = results.slice(0, state.explore.page * CONFIG.pageSize);
+    const instantPreview = instants.slice(0, 12);
     app.innerHTML = `
       <section class="page">
         <header class="page-header">
           <p class="eyebrow">Explora con calma</p>
-          <h1>Encuentra el mensaje que necesitas</h1>
-          <p>Busca una palabra, una idea o recorre los temas que pueden acompañar tu momento.</p>
+          <h1>Dos caminos para acompañar tu día</h1>
+          <p>Busca mensajes de Vida Feliz o recorre la colección visual de Instante espírita.</p>
         </header>
-        ${exploreForm(false)}
-        ${state.explore.query ? `
-          <section aria-labelledby="search-results-title">
-            <div class="section-row">
-              <div><h2 id="search-results-title" class="section-title">Resultados de tu búsqueda</h2><p>${visible.length ? "Abre el mensaje que más resuene contigo." : "Prueba con otra palabra o número."}</p></div>
-              <span class="result-count">${results.length} resultado${results.length === 1 ? "" : "s"}</span>
-            </div>
-            ${visible.length ? `<div class="message-grid">${visible.map(function (message) { return messageCard(message, false); }).join("")}</div>${visible.length < results.length ? `<button class="primary-button load-more" type="button" data-action="load-more">Mostrar más</button>` : ""}` : emptyState("search", "No encontramos mensajes", "Prueba con otra palabra, un tema o el número de un mensaje.", "Limpiar búsqueda", "clear-search")}
-          </section>` : ""}
-        <section aria-labelledby="topic-list-title">
+        <section class="explore-collection" aria-labelledby="vida-feliz-explore-title">
           <div class="section-row">
-            <div><h2 id="topic-list-title" class="section-title">Temas para reflexionar</h2><p>Elige el camino que hoy quieras recorrer.</p></div>
+            <div><h2 id="vida-feliz-explore-title" class="section-title">Vida Feliz</h2><p>Encuentra un mensaje por palabra, número o tema.</p></div>
           </div>
+          ${exploreForm(false)}
+          ${state.explore.query ? `
+            <section aria-labelledby="search-results-title">
+              <div class="section-row"><div><h3 id="search-results-title" class="section-title small-title">Resultados</h3></div><span class="result-count">${results.length} resultado${results.length === 1 ? "" : "s"}</span></div>
+              ${visible.length ? `<div class="message-grid">${visible.map(function (message) { return messageCard(message, false); }).join("")}</div>${visible.length < results.length ? `<button class="primary-button load-more" type="button" data-action="load-more">Mostrar más</button>` : ""}` : emptyState("search", "No encontramos mensajes", "Prueba con otra palabra, un tema o el número de un mensaje.", "Limpiar búsqueda", "clear-search")}
+            </section>` : ""}
           <div class="theme-grid">
-            <a class="theme-card all-card" href="#tema=__all__">
+            <a class="theme-card all-card" href="#vida-feliz/tema/todos">
               <span class="theme-icon">${icon("book")}</span>
-              <span><h2>Todos los mensajes</h2><p>Recorre los 200 mensajes en el orden que prefieras.</p></span>
+              <span><h3>Todos los mensajes</h3><p>Recorre los 200 mensajes en el orden que prefieras.</p></span>
               <small>${messages.length} mensajes</small>
             </a>
             ${TOPICS.map(function (topic) { return `
-              <a class="theme-card" href="#tema=${encodeURIComponent(topic.name)}">
+              <a class="theme-card" href="#vida-feliz/tema/${topicSlug(topic.name)}">
                 <span class="theme-icon">${icon(topic.icon)}</span>
-                <span><h2>${escapeHtml(topic.name)}</h2><p>${escapeHtml(topic.description)}</p></span>
+                <span><h3>${escapeHtml(topic.name)}</h3><p>${escapeHtml(topic.description)}</p></span>
                 <small>${topicCount(topic.name)} mensajes</small>
               </a>`; }).join("")}
           </div>
+        </section>
+        <section class="explore-collection instant-explore" aria-labelledby="instant-explore-title">
+          <div class="section-row">
+            <div><h2 id="instant-explore-title" class="section-title">Instante espírita</h2><p>Una colección visual para contemplar con serenidad.</p></div>
+            <a class="text-button" href="#instantes">Ver las 263 imágenes</a>
+          </div>
+          <div class="instant-grid preview-grid">${instantPreview.map(instantCard).join("")}</div>
         </section>
       </section>`;
     bindExploreForm(function (keepFocus) { renderTopics(keepFocus); });
@@ -500,7 +1160,7 @@
           <p>${escapeHtml(description)}</p>
         </header>
         <div class="section-row" style="margin-top:0">
-          <a class="text-button" href="#temas">${icon("arrowLeft")}Volver a los temas</a>
+          <a class="text-button" href="#explorar">${icon("arrowLeft")}Volver a Explorar</a>
           <span class="result-count">${results.length} mensaje${results.length === 1 ? "" : "s"}</span>
         </div>
         ${exploreForm(true)}
@@ -522,16 +1182,34 @@
 
   function renderFavorites() {
     document.title = "Favoritos · Vida Feliz";
-    const ids = favorites();
-    const items = messages.filter(function (message) { return ids.includes(message.numeroOriginal); }).sort(function (a, b) { return a.numeroOriginal - b.numeroOriginal; });
+    const orderedRecords = favoriteRecords().slice().sort(function (a, b) {
+      return Date.parse(b.savedAt) - Date.parse(a.savedAt);
+    });
+    const messageItems = orderedRecords
+      .filter(function (record) { return record.type === "vida-feliz"; })
+      .map(function (record) { return messageById(record.id); })
+      .filter(Boolean);
+    const instantItems = orderedRecords
+      .filter(function (record) { return record.type === "instante-espirita"; })
+      .map(function (record) { return instantById(record.id); })
+      .filter(Boolean);
+    const hasAny = messageItems.length || instantItems.length;
     app.innerHTML = `
       <section class="page">
         <header class="page-header">
-          <p class="eyebrow">Mensajes para volver</p>
+          <p class="eyebrow">Contenidos para volver</p>
           <h1>Tus favoritos</h1>
-          <p>Aquí permanecen los mensajes que decidiste guardar para releer con calma.</p>
+          <p>Aquí permanecen los mensajes y las imágenes que decidiste guardar.</p>
         </header>
-        ${items.length ? `<div class="message-grid">${items.map(function (message) { return messageCard(message, true); }).join("")}</div>` : emptyState("heart", "Aún no has guardado mensajes", "Cuando alguno llegue especialmente a tu corazón, podrás conservarlo aquí.", "Explorar temas", "go-topics")}
+        ${hasAny ? `
+          <section aria-labelledby="favorite-messages-title">
+            <div class="section-row"><div><h2 id="favorite-messages-title" class="section-title">Vida Feliz</h2><p>${messageItems.length} mensaje${messageItems.length === 1 ? "" : "s"} guardado${messageItems.length === 1 ? "" : "s"}.</p></div></div>
+            ${messageItems.length ? `<div class="message-grid">${messageItems.map(function (message) { return messageCard(message, true); }).join("")}</div>` : `<p class="quiet-empty">Aún no has guardado mensajes de Vida Feliz.</p>`}
+          </section>
+          <section aria-labelledby="favorite-instants-title" class="favorites-section">
+            <div class="section-row"><div><h2 id="favorite-instants-title" class="section-title">Instante espírita</h2><p>${instantItems.length} imagen${instantItems.length === 1 ? "" : "es"} guardada${instantItems.length === 1 ? "" : "s"}.</p></div></div>
+            ${instantItems.length ? `<div class="instant-grid">${instantItems.map(instantCard).join("")}</div>` : `<p class="quiet-empty">Aún no has guardado imágenes.</p>`}
+          </section>` : emptyState("heart", "Aún no tienes favoritos", "Guarda un mensaje o una imagen para volver a ellos con calma.", "Explorar", "go-topics")}
       </section>`;
   }
 
@@ -561,7 +1239,17 @@
   }
 
   function chooseAutomaticVoice() {
-    return state.voices.find(function (voice) { return /^es(-|_)/i.test(voice.lang); }) || state.voices[0] || null;
+    return state.voices.slice().sort(function (a, b) {
+      return voicePriority(a) - voicePriority(b);
+    })[0] || null;
+  }
+
+  function voicePriority(voice) {
+    const lang = String(voice && voice.lang || "").replace("_", "-").toLowerCase();
+    if (lang === "es-co") return 0;
+    if (lang === "es-419") return 1;
+    if (lang.indexOf("es-") === 0 || lang === "es") return 2;
+    return 3;
   }
 
   function voiceOptions() {
@@ -620,46 +1308,115 @@
             </div>
             <div class="voice-actions">
               <button class="secondary-button" type="button" data-action="test-voice">${icon("play")}Probar voz</button>
+              <button class="secondary-button" type="button" data-action="pause-speech" ${state.currentUtterance && !state.speechPaused ? "" : "disabled"}>${icon("pause")}Pausar</button>
+              <button class="secondary-button" type="button" data-action="resume-speech" ${state.currentUtterance && state.speechPaused ? "" : "disabled"}>${icon("play")}Reanudar</button>
               <button class="secondary-button" type="button" data-action="stop-speech">${icon("stop")}Detener lectura</button>
             </div>
             ${state.voices.length ? "" : `<p class="explore-help">Las voces aparecerán cuando el navegador termine de cargarlas.</p>`}
           </section>
 
           <section class="info-card">
-            <h2>Vida Feliz</h2>
-            <p>Mensajes para acompañar tu camino de reflexión, serenidad y crecimiento interior.</p>
+            <h2>Vida Feliz + Instante espírita</h2>
+            <p>Mensajes para acompañar tu camino y una colección visual para detenerte con serenidad.</p>
             <ul class="meta-list">
               <li><span>Espíritu</span><strong>Joanna de Ângelis</strong></li>
               <li><span>Psicografía</span><strong>Divaldo Pereira Franco</strong></li>
+              <li><span>Mensajes</span><strong>200</strong></li>
+              <li><span>Instantes</span><strong>263</strong></li>
               <li><span>Versión de la aplicación</span><strong>${CONFIG.version}</strong></li>
             </ul>
+          </section>
+
+          <section class="settings-card about-links">
+            <h2>Información</h2>
+            <div class="setting-row"><span><strong>Fuentes</strong><small>Conoce la atribución de Vida Feliz y las reglas de Instante espírita.</small></span><a class="secondary-button" href="#fuentes">Ver fuentes</a></div>
+            <div class="setting-row"><span><strong>Acerca de</strong><small>Propósito y alcance de esta aplicación.</small></span><a class="secondary-button" href="#acerca">Leer</a></div>
           </section>
 
           <section class="settings-card">
             <h2>Privacidad</h2>
             <p class="privacy-note">Tus favoritos, preferencias e historial permanecen en este dispositivo. La aplicación no solicita cuentas ni envía tu información.</p>
             <div class="setting-row"><span><strong>Historial de lectura</strong><small>${readMessages().length} mensajes recorridos.</small></span><button class="secondary-button" type="button" data-action="clear-read">${icon("trash")}Borrar historial</button></div>
-            <div class="setting-row"><span><strong>Favoritos</strong><small>${favorites().length} mensajes guardados.</small></span><button class="secondary-button" type="button" data-action="clear-favorites">${icon("trash")}Borrar favoritos</button></div>
+            <div class="setting-row"><span><strong>Favoritos</strong><small>${favoriteRecords().length} contenidos guardados.</small></span><button class="secondary-button" type="button" data-action="clear-favorites">${icon("trash")}Borrar favoritos</button></div>
           </section>
         </div>
       </section>`;
   }
 
+  function renderSources() {
+    document.title = "Fuentes · Vida Feliz";
+    app.innerHTML = `
+      <section class="page narrow">
+        <header class="page-header"><p class="eyebrow">Trazabilidad</p><h1>Fuentes</h1><p>La información visible se presenta de forma diferenciada para no atribuir contenidos sin evidencia.</p></header>
+        <section class="settings-card source-card">
+          <h2>Vida Feliz</h2>
+          <ul class="meta-list">
+            <li><span>Obra</span><strong>Vida Feliz</strong></li>
+            <li><span>Espíritu</span><strong>Joanna de Ângelis</strong></li>
+            <li><span>Psicografía</span><strong>Divaldo Pereira Franco</strong></li>
+            <li><span>Universo</span><strong>200 mensajes</strong></li>
+          </ul>
+          <p class="source-note"><strong>Vida Feliz · Mensaje N.º {número}</strong><span>Espíritu: Joanna de Ângelis · Psicografía: Divaldo Pereira Franco</span></p>
+        </section>
+        <section class="settings-card source-card">
+          <h2>Instante espírita</h2>
+          <p>Colección visual autorizada para esta PWA. La autoría y la obra de cada imagen se muestran únicamente cuando han sido catalogadas y verificadas.</p>
+          <p>No se atribuye la colección completa a Joanna de Ângelis ni a Divaldo Pereira Franco.</p>
+        </section>
+        <a class="text-button" href="#mas">${icon("arrowLeft")}Volver a Más</a>
+      </section>`;
+  }
+
+  function renderAbout() {
+    document.title = "Acerca de · Vida Feliz";
+    app.innerHTML = `
+      <section class="page narrow">
+        <header class="page-header"><p class="eyebrow">Acerca de</p><h1>Un momento para tu camino</h1></header>
+        <section class="settings-card prose-card">
+          <p>Vida Feliz es una aplicación de acompañamiento diario que presenta mensajes de la obra Vida Feliz y una colección visual denominada Instante espírita.</p>
+          <p>Su propósito es ofrecer un momento de reflexión, serenidad y crecimiento interior.</p>
+          <p>Los mensajes de Vida Feliz corresponden al Espíritu Joanna de Ângelis, mediante la psicografía de Divaldo Pereira Franco.</p>
+          <p>La información de autoría y obra de cada Instante espírita se mostrará únicamente cuando haya sido verificada.</p>
+        </section>
+        <a class="text-button" href="#mas">${icon("arrowLeft")}Volver a Más</a>
+      </section>`;
+  }
+
   function renderNotFound() {
     document.title = "No encontrado · Vida Feliz";
-    app.innerHTML = `<section class="page narrow">${emptyState("compass", "No encontramos esta sección", "Regresa al mensaje de hoy para continuar.", "Ir a hoy", "go-today")}</section>`;
+    app.innerHTML = `<section class="page narrow"><div class="empty-state"><span class="empty-icon">${icon("compass")}</span><h1>No encontramos esta sección</h1><p>Regresa al mensaje de hoy para continuar.</p><button class="secondary-button" type="button" data-action="go-today">Ir a hoy</button></div></section>`;
+  }
+
+  function safeDecode(value) {
+    try {
+      return decodeURIComponent(value);
+    } catch (_) {
+      return null;
+    }
   }
 
   function parseRoute() {
-    const raw = (location.hash || "#hoy").slice(1);
-    if (raw.indexOf("tema=") === 0) return { name: "topic", value: decodeURIComponent(raw.slice(5)) };
+    const raw = (location.hash || "#hoy").slice(1).replace(/^\//, "");
+    if (raw === "temas") return { name: "redirect-explore" };
+    if (raw.indexOf("tema=") === 0) return { name: "topic", value: safeDecode(raw.slice(5)) };
     if (raw.indexOf("mensaje=") === 0) return { name: "message", value: Number(raw.slice(8)) };
-    if (["hoy", "temas", "favoritos", "mas"].includes(raw)) return { name: raw };
+    if (raw === "vida-feliz") return { name: "explore" };
+    if (raw.indexOf("vida-feliz/mensaje/") === 0) return { name: "message", value: Number(raw.split("/").pop()) };
+    if (raw.indexOf("vida-feliz/tema/") === 0) {
+      const decodedTopic = safeDecode(raw.split("/").pop());
+      return { name: "topic", value: decodedTopic == null ? null : topicFromSlug(decodedTopic) };
+    }
+    if (raw === "instantes") return { name: "instants" };
+    if (raw.indexOf("instantes/") === 0) return { name: "instant", value: safeDecode(raw.split("/").pop()) };
+    if (raw === "fuentes") return { name: "sources" };
+    if (raw === "acerca") return { name: "about" };
+    if (raw === "configuracion") return { name: "mas" };
+    if (["hoy", "explorar", "favoritos", "mas"].includes(raw)) return { name: raw === "explorar" ? "explore" : raw };
     return { name: "not-found" };
   }
 
   function updateNavigation(route) {
-    const active = route.name === "topic" || route.name === "message" ? "temas" : route.name;
+    const active = ["topic", "message", "instants", "instant", "explore"].includes(route.name) ? "explorar" : (["sources", "about"].includes(route.name) ? "mas" : route.name);
     document.querySelectorAll("[data-route-link]").forEach(function (link) {
       const isActive = link.dataset.routeLink === active;
       link.classList.toggle("active", isActive);
@@ -667,33 +1424,58 @@
     });
   }
 
+  function focusMainContent() {
+    const target = app.querySelector("h1") || app;
+    if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+    try {
+      target.focus({ preventScroll: true });
+    } catch (_) {
+      target.focus();
+    }
+  }
+
   function render(options) {
     const opts = options || {};
     const scrollY = window.scrollY;
-    if (messages.length !== CONFIG.totalMensajes) {
-      app.innerHTML = `<section class="page narrow">${emptyState("info", "Contenido incompleto", "La aplicación esperaba 200 mensajes y no pudo iniciar correctamente.", "Recargar", "reload")}</section>`;
+    if (messages.length !== CONFIG.totalMensajes || instants.length !== 263) {
+      app.innerHTML = `<section class="page narrow">${emptyState("info", "Contenido incompleto", "La aplicación esperaba 200 mensajes y 263 imágenes y no pudo iniciar correctamente.", "Recargar", "reload")}</section>`;
       return;
     }
     const route = parseRoute();
+    if (route.name === "redirect-explore") {
+      location.replace(location.href.split("#")[0] + "#explorar");
+      return;
+    }
     updateNavigation(route);
     if (route.name === "hoy") renderHome();
-    else if (route.name === "temas") renderTopics(false);
-    else if (route.name === "topic") renderTopicDetail(route.value, false);
+    else if (route.name === "explore") renderTopics(false);
+    else if (route.name === "topic") route.value ? renderTopicDetail(route.value, false) : renderNotFound();
     else if (route.name === "favoritos") renderFavorites();
     else if (route.name === "message") renderMessageDetail(route.value);
+    else if (route.name === "instants") renderInstantGallery(false);
+    else if (route.name === "instant") renderInstantDetail(route.value);
+    else if (route.name === "sources") renderSources();
+    else if (route.name === "about") renderAbout();
     else if (route.name === "mas") renderMore();
     else renderNotFound();
 
-    if (opts.preserveScroll) requestAnimationFrame(function () { window.scrollTo(0, scrollY); });
-    else window.scrollTo({ top: 0, behavior: "auto" });
+    const routeKey = location.hash || "#hoy";
+    const targetScroll = opts.preserveScroll
+      ? scrollY
+      : (opts.restoreScroll ? state.scrollPositions.get(routeKey) || 0 : 0);
+    requestAnimationFrame(function () {
+      window.scrollTo({ top: targetScroll, behavior: "auto" });
+      if (opts.focusMain) focusMainContent();
+    });
   }
 
   async function shareMessage(id) {
     const message = messageById(id);
     if (!message) return;
-    const text = `Vida Feliz · Mensaje ${message.numeroOriginal}\n\n${message.textoRevisado || message.textoOriginal}\n\nEspíritu: Joanna de Ângelis\nPsicografía: Divaldo Pereira Franco`;
-    const shareData = { title: `Vida Feliz · Mensaje ${message.numeroOriginal}`, text: text };
-    if (["http:", "https:"].includes(location.protocol)) shareData.url = location.href.split("#")[0] + `#mensaje=${message.numeroOriginal}`;
+    const reflection = message.reflexion || message.preguntaReflexion || "¿Qué enseñanza de este mensaje puedes llevar hoy a tu vida?";
+    const text = `Vida Feliz · Mensaje N.º ${message.numeroOriginal}\n\n${message.textoRevisado || message.textoOriginal}\n\nReflexión para tu día\n\n${reflection}\n\nEspíritu: Joanna de Ângelis\nPsicografía: Divaldo Pereira Franco`;
+    const shareData = { title: `Vida Feliz · Mensaje N.º ${message.numeroOriginal}`, text: text };
+    if (["http:", "https:"].includes(location.protocol)) shareData.url = location.href.split("#")[0] + `#vida-feliz/mensaje/${message.numeroOriginal}`;
     try {
       if (navigator.share) {
         await navigator.share(shareData);
@@ -731,9 +1513,9 @@
     if (!("speechSynthesis" in window)) return;
     const list = window.speechSynthesis.getVoices().slice();
     list.sort(function (a, b) {
-      const aSpanish = /^es(-|_)/i.test(a.lang) ? 0 : 1;
-      const bSpanish = /^es(-|_)/i.test(b.lang) ? 0 : 1;
-      return aSpanish - bSpanish || String(a.lang).localeCompare(String(b.lang)) || String(a.name).localeCompare(String(b.name));
+      return voicePriority(a) - voicePriority(b) ||
+        String(a.lang).localeCompare(String(b.lang)) ||
+        String(a.name).localeCompare(String(b.name));
     });
     state.voices = list;
     if (parseRoute().name === "mas") render({ preserveScroll: true });
@@ -753,24 +1535,27 @@
     const utterance = new SpeechSynthesisUtterance(text);
     const voice = selectedVoice();
     if (voice) utterance.voice = voice;
-    utterance.lang = voice && voice.lang ? voice.lang : "es-ES";
+    utterance.lang = voice && voice.lang ? voice.lang : "es-CO";
     utterance.rate = speechRate();
     utterance.pitch = 1;
     utterance.onend = function () {
       state.speakingMessageId = null;
       state.speakingPreview = false;
+      state.speechPaused = false;
       state.currentUtterance = null;
       render({ preserveScroll: true });
     };
     utterance.onerror = function () {
       state.speakingMessageId = null;
       state.speakingPreview = false;
+      state.speechPaused = false;
       state.currentUtterance = null;
       showToast("La lectura se interrumpió.");
       render({ preserveScroll: true });
     };
     state.speakingMessageId = preview ? null : Number(messageId);
     state.speakingPreview = Boolean(preview);
+    state.speechPaused = false;
     state.currentUtterance = utterance;
     window.speechSynthesis.speak(utterance);
     render({ preserveScroll: true });
@@ -786,10 +1571,27 @@
     speakText("La serenidad permite escuchar con mayor claridad la voz de la conciencia.", null, true);
   }
 
+  function pauseSpeech() {
+    if (!state.currentUtterance || !("speechSynthesis" in window) || state.speechPaused) return;
+    window.speechSynthesis.pause();
+    state.speechPaused = true;
+    showToast("Lectura en pausa.");
+    if (parseRoute().name === "mas") render({ preserveScroll: true });
+  }
+
+  function resumeSpeech() {
+    if (!state.currentUtterance || !("speechSynthesis" in window) || !state.speechPaused) return;
+    window.speechSynthesis.resume();
+    state.speechPaused = false;
+    showToast("Lectura reanudada.");
+    if (parseRoute().name === "mas") render({ preserveScroll: true });
+  }
+
   function stopSpeech(shouldRender) {
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     state.speakingMessageId = null;
     state.speakingPreview = false;
+    state.speechPaused = false;
     state.currentUtterance = null;
     if (shouldRender !== false) render({ preserveScroll: true });
   }
@@ -830,25 +1632,40 @@
     if (route.name === "topic") renderTopicDetail(route.value, true); else renderTopics(true);
   }
 
+  function clearInstantSearch() {
+    state.instantExplore = { query: "", theme: "all" };
+    state.instantPage = 1;
+    renderInstantGallery(true);
+  }
+
   function handleAction(button) {
     const action = button.dataset.action;
     const id = Number(button.dataset.id);
     if (action === "favorite") toggleFavorite(id);
+    else if (action === "instant-favorite") toggleInstantFavorite(button.dataset.id);
     else if (action === "share") shareMessage(id);
+    else if (action === "instant-share") shareInstant(button.dataset.id);
     else if (action === "speak") speakMessage(id);
     else if (action === "stop-speech") stopSpeech(true);
+    else if (action === "pause-speech") pauseSpeech();
+    else if (action === "resume-speech") resumeSpeech();
     else if (action === "test-voice") testVoice();
     else if (action === "set-appearance") applyAppearance(button.dataset.value);
     else if (action === "set-font") applyFont(button.dataset.value);
     else if (action === "enter-serene") toggleSerene(true);
     else if (action === "exit-serene") toggleSerene(false);
     else if (action === "clear-search") clearSearch();
+    else if (action === "clear-instant-search") clearInstantSearch();
     else if (action === "load-more") {
       state.explore.page += 1;
       const route = parseRoute();
       if (route.name === "topic") renderTopicDetail(route.value, false); else renderTopics(false);
     }
-    else if (action === "go-topics") location.hash = "#temas";
+    else if (action === "load-more-instants") {
+      state.instantPage += 1;
+      renderInstantGallery(false);
+    }
+    else if (action === "go-topics") location.hash = "#explorar";
     else if (action === "go-today") location.hash = "#hoy";
     else if (action === "reload") location.reload();
     else if (action === "clear-read") {
@@ -859,13 +1676,24 @@
       }
     }
     else if (action === "clear-favorites") {
-      if (window.confirm("¿Deseas borrar todos los mensajes favoritos guardados en este dispositivo?")) {
-        setStoredArray(STORAGE.favorites, []);
-        showToast("Favoritos borrados.");
-        render({ preserveScroll: true });
+      if (window.confirm("¿Deseas borrar todos los favoritos guardados en este dispositivo?")) {
+        if (setFavoriteRecords([])) {
+          syncInstantCachePreferences();
+          showToast("Favoritos borrados.");
+          render({ preserveScroll: true });
+        } else {
+          showToast("No fue posible borrar los favoritos.");
+        }
       }
     }
-    else if (action === "apply-update" && state.installingWorker) state.installingWorker.postMessage({ type: "SKIP_WAITING" });
+    else if (action === "apply-update" && state.installingWorker) {
+      updateBanner.hidden = true;
+      state.installingWorker.postMessage({ type: "SKIP_WAITING" });
+    }
+    else if (action === "dismiss-update") {
+      updateBanner.hidden = true;
+      state.installingWorker = null;
+    }
   }
 
   function handleSettingChange(target) {
@@ -884,46 +1712,74 @@
 
   function registerServiceWorker() {
     const allowed = location.protocol === "https:" || ["localhost", "127.0.0.1"].includes(location.hostname);
-    if (!("serviceWorker" in navigator) || !allowed) return;
+    updateBanner.hidden = true;
+    if (!navigator.serviceWorker || !allowed) return;
+
+    function offerUpdate(worker) {
+      if (!worker || !navigator.serviceWorker.controller) return;
+      state.installingWorker = worker;
+      updateBanner.hidden = false;
+    }
+
     navigator.serviceWorker.register("./service-worker.js").then(function (registration) {
+      if (registration.waiting) offerUpdate(registration.waiting);
       registration.addEventListener("updatefound", function () {
         const worker = registration.installing;
         if (!worker) return;
         worker.addEventListener("statechange", function () {
-          if (worker.state === "installed" && navigator.serviceWorker.controller) {
-            state.installingWorker = worker;
-            updateBanner.hidden = false;
-          }
+          if (worker.state === "installed") offerUpdate(worker);
         });
       });
-      if (registration.waiting) {
-        state.installingWorker = registration.waiting;
-        updateBanner.hidden = false;
-      }
+      window.setTimeout(function () { registration.update().catch(function () {}); }, 2500);
     }).catch(function () { /* La aplicación continúa disponible sin registro offline. */ });
 
-    let refreshing = false;
     navigator.serviceWorker.addEventListener("controllerchange", function () {
-      if (refreshing) return;
-      refreshing = true;
+      if (state.updateReloading || sessionStorage.getItem("vida-feliz:update-reload") === "1") return;
+      state.updateReloading = true;
+      sessionStorage.setItem("vida-feliz:update-reload", "1");
       location.reload();
     });
+    window.addEventListener("load", function () { sessionStorage.removeItem("vida-feliz:update-reload"); }, { once: true });
   }
 
   function validateContent() {
-    if (messages.length !== CONFIG.totalMensajes) return false;
+    if (messages.length !== CONFIG.totalMensajes || instants.length !== 263 || instantThemes.length !== 263) return false;
     const numbers = messages.map(function (message) { return Number(message.numeroOriginal); });
     const uniqueNumbers = new Set(numbers);
     const reflections = messages.map(function (message) { return String(message.reflexion || message.preguntaReflexion || "").trim(); });
     const uniqueReflections = new Set(reflections.map(normalizeText));
+    const instantIds = instants.map(function (item) { return item.id; });
+    const themeIds = instantThemes.map(function (item) { return item && item.id; });
+    const sourceNumbers = new Set(instants.map(function (item) { return Number(item.sourceFileNumber); }));
+    const missing = [251, 253, 254, 255];
     return uniqueNumbers.size === CONFIG.totalMensajes &&
       numbers.every(function (number, index) { return number === index + 1; }) &&
       messages.every(function (message) { return String(message.textoOriginal || "").trim().length > 0; }) &&
-      reflections.every(Boolean) && uniqueReflections.size === CONFIG.totalMensajes;
+      reflections.every(Boolean) && uniqueReflections.size === CONFIG.totalMensajes &&
+      new Set(instantIds).size === 263 &&
+      instantIds.every(function (id, index) { return id === "IE-" + String(index + 1).padStart(4, "0"); }) &&
+      themeIds.every(function (id, index) { return id === "IE-" + String(index + 1).padStart(4, "0"); }) &&
+      instantThemes.every(function (item) {
+        return item && ["Pendiente", "Propuesto", "Observado", "Aprobado"].includes(item.status) &&
+          (!item.primaryTheme || typeof item.primaryTheme === "string") &&
+          Array.isArray(item.secondaryThemes) && item.secondaryThemes.length <= 2;
+      }) &&
+      instantConfig.intervalDays === 3 &&
+      instantConfig.timeZone === "America/Bogota" &&
+      typeof instantConfig.contentReleaseId === "string" && Boolean(instantConfig.contentReleaseId) &&
+      typeof instantConfig.catalogVersion === "string" && Boolean(instantConfig.catalogVersion) &&
+      validISODate(instantConfig.baseDate) &&
+      featuredCycleIds.length === 263 &&
+      featuredCycleIds.every(function (id, index) { return id === instantIds[index]; }) &&
+      missing.every(function (number) { return !sourceNumbers.has(number); });
   }
 
   function init() {
     fillStaticIcons();
+    migrateStorage();
+    favoriteRecords();
+    if (typeof history !== "undefined" && "scrollRestoration" in history) history.scrollRestoration = "manual";
+    state.currentRouteKey = location.hash || "#hoy";
     const oldTheme = getStoredValue(CONFIG.storagePrefix + "theme", "");
     const preferredAppearance = getStoredValue(STORAGE.appearance, oldTheme === "dark" ? "noche" : "luz");
     const oldFont = getStoredValue(CONFIG.storagePrefix + "font", "");
@@ -934,18 +1790,28 @@
     scheduleMidnightRefresh();
     scheduleGreetingRefresh();
     registerServiceWorker();
+    syncInstantCachePreferences();
+
+    const localNotice = document.getElementById("local-notice");
+    if (localNotice) localNotice.hidden = location.protocol !== "file:";
+
+    if (!validISODate(instantConfig.baseDate) && location.protocol === "https:" && getStoredValue(STORAGE.catalogNotice, "") !== "shown") {
+      setStoredValue(STORAGE.catalogNotice, "shown");
+      window.setTimeout(function () { showToast("La fecha oficial del ciclo de tres días de Instante espírita sigue pendiente."); }, 900);
+    }
 
     if (!validateContent()) {
-      app.innerHTML = `<section class="page narrow">${emptyState("info", "Contenido incompleto", "No fue posible iniciar los 200 mensajes correctamente.", "Recargar", "reload")}</section>`;
+      app.innerHTML = `<section class="page narrow">${emptyState("info", "Contenido incompleto", "No fue posible iniciar los 200 mensajes y las 263 imágenes correctamente.", "Recargar", "reload")}</section>`;
     } else {
       render();
     }
 
     window.addEventListener("hashchange", function () {
+      state.scrollPositions.set(state.currentRouteKey, window.scrollY);
+      state.currentRouteKey = location.hash || "#hoy";
       stopSpeech(false);
       if (state.serene) toggleSerene(false);
-      state.explore.page = 1;
-      render();
+      render({ restoreScroll: true, focusMain: true });
     });
     window.addEventListener("online", updateNetworkStatus);
     window.addEventListener("offline", updateNetworkStatus);
@@ -959,6 +1825,7 @@
       if (event.target.matches("[data-setting]")) handleSettingChange(event.target);
     });
   }
+
 
   document.addEventListener("DOMContentLoaded", init);
 })();
